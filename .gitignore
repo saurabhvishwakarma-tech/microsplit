@@ -3,3 +3,9 @@ parsers/phase1_parser/target/
 __pycache__/
 *.log
 .venv/
+joern/
+*.zip
+output/
+parsers/phase1_parser/target/
+__pycache__/
+*.log
