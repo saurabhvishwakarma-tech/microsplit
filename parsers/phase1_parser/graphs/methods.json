@@ -1,0 +1,1702 @@
+[
+  {
+    "fullName": "org.springframework.samples.petclinic.model.BaseEntity.getId()",
+    "name": "getId",
+    "className": "BaseEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "Integer",
+    "params": "[]",
+    "body": "public Integer getId() {\r\n    return id;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.BaseEntity.setId(Integer id)",
+    "name": "setId",
+    "className": "BaseEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "void",
+    "params": "[Integer id]",
+    "body": "public void setId(Integer id) {\r\n    this.id \u003d id;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.BaseEntity.isNew()",
+    "name": "isNew",
+    "className": "BaseEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "boolean",
+    "params": "[]",
+    "body": "public boolean isNew() {\r\n    return this.id \u003d\u003d null;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.NamedEntity.getName()",
+    "name": "getName",
+    "className": "NamedEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getName() {\r\n    return this.name;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.NamedEntity.setName(String name)",
+    "name": "setName",
+    "className": "NamedEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "void",
+    "params": "[String name]",
+    "body": "public void setName(String name) {\r\n    this.name \u003d name;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.NamedEntity.toString()",
+    "name": "toString",
+    "className": "NamedEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@Override\r\npublic String toString() {\r\n    return this.getName();\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.model.NamedEntity.getName()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.Person.getFirstName()",
+    "name": "getFirstName",
+    "className": "Person",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getFirstName() {\r\n    return this.firstName;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.Person.setFirstName(String firstName)",
+    "name": "setFirstName",
+    "className": "Person",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "void",
+    "params": "[String firstName]",
+    "body": "public void setFirstName(String firstName) {\r\n    this.firstName \u003d firstName;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.Person.getLastName()",
+    "name": "getLastName",
+    "className": "Person",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getLastName() {\r\n    return this.lastName;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.Person.setLastName(String lastName)",
+    "name": "setLastName",
+    "className": "Person",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "void",
+    "params": "[String lastName]",
+    "body": "public void setLastName(String lastName) {\r\n    this.lastName \u003d lastName;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getAddress()",
+    "name": "getAddress",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getAddress() {\r\n    return this.address;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.setAddress(String address)",
+    "name": "setAddress",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[String address]",
+    "body": "public void setAddress(String address) {\r\n    this.address \u003d address;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getCity()",
+    "name": "getCity",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getCity() {\r\n    return this.city;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.setCity(String city)",
+    "name": "setCity",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[String city]",
+    "body": "public void setCity(String city) {\r\n    this.city \u003d city;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getTelephone()",
+    "name": "getTelephone",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getTelephone() {\r\n    return this.telephone;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.setTelephone(String telephone)",
+    "name": "setTelephone",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[String telephone]",
+    "body": "public void setTelephone(String telephone) {\r\n    this.telephone \u003d telephone;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPets()",
+    "name": "getPets",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "List\u003cPet\u003e",
+    "params": "[]",
+    "body": "public List\u003cPet\u003e getPets() {\r\n    return this.pets;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.addPet(Pet pet)",
+    "name": "addPet",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[Pet pet]",
+    "body": "public void addPet(Pet pet) {\r\n    if (pet.isNew()) {\r\n        getPets().add(pet);\r\n    }\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Owner.getPets()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPet(String name)",
+    "name": "getPet",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Pet",
+    "params": "[String name]",
+    "body": "public Pet getPet(String name) {\r\n    return getPet(name, false);\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Owner.getPet(java.lang.String, boolean)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPet(Integer id)",
+    "name": "getPet",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Pet",
+    "params": "[Integer id]",
+    "body": "public Pet getPet(Integer id) {\r\n    for (Pet pet : getPets()) {\r\n        if (!pet.isNew()) {\r\n            Integer compId \u003d pet.getId();\r\n            if (compId.equals(id)) {\r\n                return pet;\r\n            }\r\n        }\r\n    }\r\n    return null;\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Owner.getPets()",
+      "java.lang.Integer.equals(java.lang.Object)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPet(String name, boolean ignoreNew)",
+    "name": "getPet",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Pet",
+    "params": "[String name, boolean ignoreNew]",
+    "body": "public Pet getPet(String name, boolean ignoreNew) {\r\n    for (Pet pet : getPets()) {\r\n        String compName \u003d pet.getName();\r\n        if (compName !\u003d null \u0026\u0026 compName.equalsIgnoreCase(name)) {\r\n            if (!ignoreNew || !pet.isNew()) {\r\n                return pet;\r\n            }\r\n        }\r\n    }\r\n    return null;\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Owner.getPets()",
+      "java.lang.String.equalsIgnoreCase(java.lang.String)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.toString()",
+    "name": "toString",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@Override\r\npublic String toString() {\r\n    return new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName()).append(\"firstName\", this.getFirstName()).append(\"address\", this.address).append(\"city\", this.city).append(\"telephone\", this.telephone).toString();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.addVisit(Integer petId, Visit visit)",
+    "name": "addVisit",
+    "className": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[Integer petId, Visit visit]",
+    "body": "public void addVisit(Integer petId, Visit visit) {\r\n    Assert.notNull(petId, \"Pet identifier must not be null!\");\r\n    Assert.notNull(visit, \"Visit must not be null!\");\r\n    Pet pet \u003d getPet(petId);\r\n    Assert.notNull(pet, \"Invalid Pet identifier!\");\r\n    pet.addVisit(visit);\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Owner.getPet(java.lang.Integer)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.setAllowedFields(WebDataBinder dataBinder)",
+    "name": "setAllowedFields",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[WebDataBinder dataBinder]",
+    "body": "@InitBinder\r\npublic void setAllowedFields(WebDataBinder dataBinder) {\r\n    dataBinder.setDisallowedFields(\"id\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.findOwner(@PathVariable(name \u003d \"ownerId\", required \u003d false) Integer ownerId)",
+    "name": "findOwner",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Owner",
+    "params": "[@PathVariable(name \u003d \"ownerId\", required \u003d false) Integer ownerId]",
+    "body": "@ModelAttribute(\"owner\")\r\npublic Owner findOwner(@PathVariable(name \u003d \"ownerId\", required \u003d false) Integer ownerId) {\r\n    return ownerId \u003d\u003d null ? new Owner() : this.owners.findById(ownerId).orElseThrow(() -\u003e new IllegalArgumentException(\"Owner not found with id: \" + ownerId + \". Please ensure the ID is correct \" + \"and the owner exists in the database.\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.initCreationForm()",
+    "name": "initCreationForm",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/owners/new\")\r\npublic String initCreationForm() {\r\n    return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.processCreationForm(@Valid Owner owner, BindingResult result, RedirectAttributes redirectAttributes)",
+    "name": "processCreationForm",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[@Valid Owner owner, BindingResult result, RedirectAttributes redirectAttributes]",
+    "body": "@PostMapping(\"/owners/new\")\r\npublic String processCreationForm(@Valid Owner owner, BindingResult result, RedirectAttributes redirectAttributes) {\r\n    if (result.hasErrors()) {\r\n        redirectAttributes.addFlashAttribute(\"error\", \"There was an error in creating the owner.\");\r\n        return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;\r\n    }\r\n    this.owners.save(owner);\r\n    redirectAttributes.addFlashAttribute(\"message\", \"New Owner Created\");\r\n    return \"redirect:/owners/\" + owner.getId();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.initFindForm()",
+    "name": "initFindForm",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/owners/find\")\r\npublic String initFindForm() {\r\n    return \"owners/findOwners\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.processFindForm(@RequestParam(defaultValue \u003d \"1\") int page, Owner owner, BindingResult result, Model model)",
+    "name": "processFindForm",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[@RequestParam(defaultValue \u003d \"1\") int page, Owner owner, BindingResult result, Model model]",
+    "body": "@GetMapping(\"/owners\")\r\npublic String processFindForm(@RequestParam(defaultValue \u003d \"1\") int page, Owner owner, BindingResult result, Model model) {\r\n    if (owner.getLastName() \u003d\u003d null) {\r\n        owner.setLastName(\"\");\r\n    }\r\n    Page\u003cOwner\u003e ownersResults \u003d findPaginatedForOwnersLastName(page, owner.getLastName());\r\n    if (ownersResults.isEmpty()) {\r\n        result.rejectValue(\"lastName\", \"notFound\", \"not found\");\r\n        return \"owners/findOwners\";\r\n    }\r\n    if (ownersResults.getTotalElements() \u003d\u003d 1) {\r\n        owner \u003d ownersResults.iterator().next();\r\n        return \"redirect:/owners/\" + owner.getId();\r\n    }\r\n    return addPaginationModel(page, model, ownersResults);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.addPaginationModel(int page, Model model, Page\u003cOwner\u003e paginated)",
+    "name": "addPaginationModel",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[int page, Model model, Page\u003cOwner\u003e paginated]",
+    "body": "private String addPaginationModel(int page, Model model, Page\u003cOwner\u003e paginated) {\r\n    List\u003cOwner\u003e listOwners \u003d paginated.getContent();\r\n    model.addAttribute(\"currentPage\", page);\r\n    model.addAttribute(\"totalPages\", paginated.getTotalPages());\r\n    model.addAttribute(\"totalItems\", paginated.getTotalElements());\r\n    model.addAttribute(\"listOwners\", listOwners);\r\n    return \"owners/ownersList\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.findPaginatedForOwnersLastName(int page, String lastname)",
+    "name": "findPaginatedForOwnersLastName",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Page\u003cOwner\u003e",
+    "params": "[int page, String lastname]",
+    "body": "private Page\u003cOwner\u003e findPaginatedForOwnersLastName(int page, String lastname) {\r\n    int pageSize \u003d 5;\r\n    Pageable pageable \u003d PageRequest.of(page - 1, pageSize);\r\n    return owners.findByLastNameStartingWith(lastname, pageable);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.initUpdateOwnerForm()",
+    "name": "initUpdateOwnerForm",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/owners/{ownerId}/edit\")\r\npublic String initUpdateOwnerForm() {\r\n    return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable(\"ownerId\") int ownerId, RedirectAttributes redirectAttributes)",
+    "name": "processUpdateOwnerForm",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[@Valid Owner owner, BindingResult result, @PathVariable(\"ownerId\") int ownerId, RedirectAttributes redirectAttributes]",
+    "body": "@PostMapping(\"/owners/{ownerId}/edit\")\r\npublic String processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable(\"ownerId\") int ownerId, RedirectAttributes redirectAttributes) {\r\n    if (result.hasErrors()) {\r\n        redirectAttributes.addFlashAttribute(\"error\", \"There was an error in updating the owner.\");\r\n        return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;\r\n    }\r\n    if (owner.getId() !\u003d ownerId) {\r\n        result.rejectValue(\"id\", \"mismatch\", \"The owner ID in the form does not match the URL.\");\r\n        redirectAttributes.addFlashAttribute(\"error\", \"Owner ID mismatch. Please try again.\");\r\n        return \"redirect:/owners/{ownerId}/edit\";\r\n    }\r\n    owner.setId(ownerId);\r\n    this.owners.save(owner);\r\n    redirectAttributes.addFlashAttribute(\"message\", \"Owner Values Updated\");\r\n    return \"redirect:/owners/{ownerId}\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.showOwner(@PathVariable(\"ownerId\") int ownerId)",
+    "name": "showOwner",
+    "className": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "ModelAndView",
+    "params": "[@PathVariable(\"ownerId\") int ownerId]",
+    "body": "@GetMapping(\"/owners/{ownerId}\")\r\npublic ModelAndView showOwner(@PathVariable(\"ownerId\") int ownerId) {\r\n    ModelAndView mav \u003d new ModelAndView(\"owners/ownerDetails\");\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(ownerId);\r\n    Owner owner \u003d optionalOwner.orElseThrow(() -\u003e new IllegalArgumentException(\"Owner not found with id: \" + ownerId + \". Please ensure the ID is correct \"));\r\n    mav.addObject(owner);\r\n    return mav;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerRepository.findByLastNameStartingWith(String lastName, Pageable pageable)",
+    "name": "findByLastNameStartingWith",
+    "className": "OwnerRepository",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Page\u003cOwner\u003e",
+    "params": "[String lastName, Pageable pageable]",
+    "body": "Page\u003cOwner\u003e findByLastNameStartingWith(String lastName, Pageable pageable);",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerRepository.findById(@Nonnull Integer id)",
+    "name": "findById",
+    "className": "OwnerRepository",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Optional\u003cOwner\u003e",
+    "params": "[@Nonnull Integer id]",
+    "body": "Optional\u003cOwner\u003e findById(@Nonnull Integer id);",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.setBirthDate(LocalDate birthDate)",
+    "name": "setBirthDate",
+    "className": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[LocalDate birthDate]",
+    "body": "public void setBirthDate(LocalDate birthDate) {\r\n    this.birthDate \u003d birthDate;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.getBirthDate()",
+    "name": "getBirthDate",
+    "className": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "LocalDate",
+    "params": "[]",
+    "body": "public LocalDate getBirthDate() {\r\n    return this.birthDate;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.getType()",
+    "name": "getType",
+    "className": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "PetType",
+    "params": "[]",
+    "body": "public PetType getType() {\r\n    return this.type;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.setType(PetType type)",
+    "name": "setType",
+    "className": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[PetType type]",
+    "body": "public void setType(PetType type) {\r\n    this.type \u003d type;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.getVisits()",
+    "name": "getVisits",
+    "className": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Collection\u003cVisit\u003e",
+    "params": "[]",
+    "body": "public Collection\u003cVisit\u003e getVisits() {\r\n    return this.visits;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.addVisit(Visit visit)",
+    "name": "addVisit",
+    "className": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[Visit visit]",
+    "body": "public void addVisit(Visit visit) {\r\n    getVisits().add(visit);\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Pet.getVisits()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.populatePetTypes()",
+    "name": "populatePetTypes",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Collection\u003cPetType\u003e",
+    "params": "[]",
+    "body": "@ModelAttribute(\"types\")\r\npublic Collection\u003cPetType\u003e populatePetTypes() {\r\n    return this.types.findPetTypes();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.findOwner(@PathVariable(\"ownerId\") int ownerId)",
+    "name": "findOwner",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Owner",
+    "params": "[@PathVariable(\"ownerId\") int ownerId]",
+    "body": "@ModelAttribute(\"owner\")\r\npublic Owner findOwner(@PathVariable(\"ownerId\") int ownerId) {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(ownerId);\r\n    Owner owner \u003d optionalOwner.orElseThrow(() -\u003e new IllegalArgumentException(\"Owner not found with id: \" + ownerId + \". Please ensure the ID is correct \"));\r\n    return owner;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.findPet(@PathVariable(\"ownerId\") int ownerId, @PathVariable(name \u003d \"petId\", required \u003d false) Integer petId)",
+    "name": "findPet",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Pet",
+    "params": "[@PathVariable(\"ownerId\") int ownerId, @PathVariable(name \u003d \"petId\", required \u003d false) Integer petId]",
+    "body": "@ModelAttribute(\"pet\")\r\npublic Pet findPet(@PathVariable(\"ownerId\") int ownerId, @PathVariable(name \u003d \"petId\", required \u003d false) Integer petId) {\r\n    if (petId \u003d\u003d null) {\r\n        return new Pet();\r\n    }\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(ownerId);\r\n    Owner owner \u003d optionalOwner.orElseThrow(() -\u003e new IllegalArgumentException(\"Owner not found with id: \" + ownerId + \". Please ensure the ID is correct \"));\r\n    return owner.getPet(petId);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.initOwnerBinder(WebDataBinder dataBinder)",
+    "name": "initOwnerBinder",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[WebDataBinder dataBinder]",
+    "body": "@InitBinder(\"owner\")\r\npublic void initOwnerBinder(WebDataBinder dataBinder) {\r\n    dataBinder.setDisallowedFields(\"id\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.initPetBinder(WebDataBinder dataBinder)",
+    "name": "initPetBinder",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[WebDataBinder dataBinder]",
+    "body": "@InitBinder(\"pet\")\r\npublic void initPetBinder(WebDataBinder dataBinder) {\r\n    dataBinder.setValidator(new PetValidator());\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.initCreationForm(Owner owner, ModelMap model)",
+    "name": "initCreationForm",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[Owner owner, ModelMap model]",
+    "body": "@GetMapping(\"/pets/new\")\r\npublic String initCreationForm(Owner owner, ModelMap model) {\r\n    Pet pet \u003d new Pet();\r\n    owner.addPet(pet);\r\n    return VIEWS_PETS_CREATE_OR_UPDATE_FORM;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.processCreationForm(Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes)",
+    "name": "processCreationForm",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes]",
+    "body": "@PostMapping(\"/pets/new\")\r\npublic String processCreationForm(Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes) {\r\n    if (StringUtils.hasText(pet.getName()) \u0026\u0026 pet.isNew() \u0026\u0026 owner.getPet(pet.getName(), true) !\u003d null)\r\n        result.rejectValue(\"name\", \"duplicate\", \"already exists\");\r\n    LocalDate currentDate \u003d LocalDate.now();\r\n    if (pet.getBirthDate() !\u003d null \u0026\u0026 pet.getBirthDate().isAfter(currentDate)) {\r\n        result.rejectValue(\"birthDate\", \"typeMismatch.birthDate\");\r\n    }\r\n    if (result.hasErrors()) {\r\n        return VIEWS_PETS_CREATE_OR_UPDATE_FORM;\r\n    }\r\n    owner.addPet(pet);\r\n    this.owners.save(owner);\r\n    redirectAttributes.addFlashAttribute(\"message\", \"New Pet has been Added\");\r\n    return \"redirect:/owners/{ownerId}\";\r\n}",
+    "calls": [
+      "java.time.LocalDate.now()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.initUpdateForm()",
+    "name": "initUpdateForm",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/pets/{petId}/edit\")\r\npublic String initUpdateForm() {\r\n    return VIEWS_PETS_CREATE_OR_UPDATE_FORM;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.processUpdateForm(Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes)",
+    "name": "processUpdateForm",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes]",
+    "body": "@PostMapping(\"/pets/{petId}/edit\")\r\npublic String processUpdateForm(Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes) {\r\n    String petName \u003d pet.getName();\r\n    if (StringUtils.hasText(petName)) {\r\n        Pet existingPet \u003d owner.getPet(petName, false);\r\n        if (existingPet !\u003d null \u0026\u0026 !existingPet.getId().equals(pet.getId())) {\r\n            result.rejectValue(\"name\", \"duplicate\", \"already exists\");\r\n        }\r\n    }\r\n    LocalDate currentDate \u003d LocalDate.now();\r\n    if (pet.getBirthDate() !\u003d null \u0026\u0026 pet.getBirthDate().isAfter(currentDate)) {\r\n        result.rejectValue(\"birthDate\", \"typeMismatch.birthDate\");\r\n    }\r\n    if (result.hasErrors()) {\r\n        return VIEWS_PETS_CREATE_OR_UPDATE_FORM;\r\n    }\r\n    updatePetDetails(owner, pet);\r\n    redirectAttributes.addFlashAttribute(\"message\", \"Pet details has been edited\");\r\n    return \"redirect:/owners/{ownerId}\";\r\n}",
+    "calls": [
+      "java.time.LocalDate.now()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.updatePetDetails(Owner owner, Pet pet)",
+    "name": "updatePetDetails",
+    "className": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[Owner owner, Pet pet]",
+    "body": "private void updatePetDetails(Owner owner, Pet pet) {\r\n    Pet existingPet \u003d owner.getPet(pet.getId());\r\n    if (existingPet !\u003d null) {\r\n        existingPet.setName(pet.getName());\r\n        existingPet.setBirthDate(pet.getBirthDate());\r\n        existingPet.setType(pet.getType());\r\n    } else {\r\n        owner.addPet(pet);\r\n    }\r\n    this.owners.save(owner);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatter.print(PetType petType, Locale locale)",
+    "name": "print",
+    "className": "PetTypeFormatter",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[PetType petType, Locale locale]",
+    "body": "@Override\r\npublic String print(PetType petType, Locale locale) {\r\n    return petType.getName();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatter.parse(String text, Locale locale)",
+    "name": "parse",
+    "className": "PetTypeFormatter",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "PetType",
+    "params": "[String text, Locale locale]",
+    "body": "@Override\r\npublic PetType parse(String text, Locale locale) throws ParseException {\r\n    Collection\u003cPetType\u003e findPetTypes \u003d this.types.findPetTypes();\r\n    for (PetType type : findPetTypes) {\r\n        if (type.getName().equals(text)) {\r\n            return type;\r\n        }\r\n    }\r\n    throw new ParseException(\"type not found: \" + text, 0);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeRepository.findPetTypes()",
+    "name": "findPetTypes",
+    "className": "PetTypeRepository",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "List\u003cPetType\u003e",
+    "params": "[]",
+    "body": "@Query(\"SELECT ptype FROM PetType ptype ORDER BY ptype.name\")\r\nList\u003cPetType\u003e findPetTypes();",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidator.validate(Object obj, Errors errors)",
+    "name": "validate",
+    "className": "PetValidator",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[Object obj, Errors errors]",
+    "body": "@Override\r\npublic void validate(Object obj, Errors errors) {\r\n    Pet pet \u003d (Pet) obj;\r\n    String name \u003d pet.getName();\r\n    if (!StringUtils.hasText(name)) {\r\n        errors.rejectValue(\"name\", REQUIRED, REQUIRED);\r\n    }\r\n    if (pet.isNew() \u0026\u0026 pet.getType() \u003d\u003d null) {\r\n        errors.rejectValue(\"type\", REQUIRED, REQUIRED);\r\n    }\r\n    if (pet.getBirthDate() \u003d\u003d null) {\r\n        errors.rejectValue(\"birthDate\", REQUIRED, REQUIRED);\r\n    }\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidator.supports(Class\u003c?\u003e clazz)",
+    "name": "supports",
+    "className": "PetValidator",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "boolean",
+    "params": "[Class\u003c?\u003e clazz]",
+    "body": "@Override\r\npublic boolean supports(Class\u003c?\u003e clazz) {\r\n    return Pet.class.isAssignableFrom(clazz);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.getDate()",
+    "name": "getDate",
+    "className": "Visit",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "LocalDate",
+    "params": "[]",
+    "body": "public LocalDate getDate() {\r\n    return this.date;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.setDate(LocalDate date)",
+    "name": "setDate",
+    "className": "Visit",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[LocalDate date]",
+    "body": "public void setDate(LocalDate date) {\r\n    this.date \u003d date;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.getDescription()",
+    "name": "getDescription",
+    "className": "Visit",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "public String getDescription() {\r\n    return this.description;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.setDescription(String description)",
+    "name": "setDescription",
+    "className": "Visit",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[String description]",
+    "body": "public void setDescription(String description) {\r\n    this.description \u003d description;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitController.setAllowedFields(WebDataBinder dataBinder)",
+    "name": "setAllowedFields",
+    "className": "VisitController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[WebDataBinder dataBinder]",
+    "body": "@InitBinder\r\npublic void setAllowedFields(WebDataBinder dataBinder) {\r\n    dataBinder.setDisallowedFields(\"id\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitController.loadPetWithVisit(@PathVariable(\"ownerId\") int ownerId, @PathVariable(\"petId\") int petId, Map\u003cString, Object\u003e model)",
+    "name": "loadPetWithVisit",
+    "className": "VisitController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Visit",
+    "params": "[@PathVariable(\"ownerId\") int ownerId, @PathVariable(\"petId\") int petId, Map\u003cString, Object\u003e model]",
+    "body": "@ModelAttribute(\"visit\")\r\npublic Visit loadPetWithVisit(@PathVariable(\"ownerId\") int ownerId, @PathVariable(\"petId\") int petId, Map\u003cString, Object\u003e model) {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d owners.findById(ownerId);\r\n    Owner owner \u003d optionalOwner.orElseThrow(() -\u003e new IllegalArgumentException(\"Owner not found with id: \" + ownerId + \". Please ensure the ID is correct \"));\r\n    Pet pet \u003d owner.getPet(petId);\r\n    model.put(\"pet\", pet);\r\n    model.put(\"owner\", owner);\r\n    Visit visit \u003d new Visit();\r\n    pet.addVisit(visit);\r\n    return visit;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitController.initNewVisitForm()",
+    "name": "initNewVisitForm",
+    "className": "VisitController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")\r\npublic String initNewVisitForm() {\r\n    return \"pets/createOrUpdateVisitForm\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitController.processNewVisitForm(@ModelAttribute Owner owner, @PathVariable int petId, @Valid Visit visit, BindingResult result, RedirectAttributes redirectAttributes)",
+    "name": "processNewVisitForm",
+    "className": "VisitController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "String",
+    "params": "[@ModelAttribute Owner owner, @PathVariable int petId, @Valid Visit visit, BindingResult result, RedirectAttributes redirectAttributes]",
+    "body": "@PostMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")\r\npublic String processNewVisitForm(@ModelAttribute Owner owner, @PathVariable int petId, @Valid Visit visit, BindingResult result, RedirectAttributes redirectAttributes) {\r\n    if (result.hasErrors()) {\r\n        return \"pets/createOrUpdateVisitForm\";\r\n    }\r\n    owner.addVisit(petId, visit);\r\n    this.owners.save(owner);\r\n    redirectAttributes.addFlashAttribute(\"message\", \"Your visit has been booked\");\r\n    return \"redirect:/owners/{ownerId}\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.PetClinicApplication.main(String() args)",
+    "name": "main",
+    "className": "PetClinicApplication",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[String[] args]",
+    "body": "public static void main(String[] args) {\r\n    SpringApplication.run(PetClinicApplication.class, args);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.PetClinicRuntimeHints.registerHints(RuntimeHints hints, ClassLoader classLoader)",
+    "name": "registerHints",
+    "className": "PetClinicRuntimeHints",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[RuntimeHints hints, ClassLoader classLoader]",
+    "body": "@Override\r\npublic void registerHints(RuntimeHints hints, ClassLoader classLoader) {\r\n    hints.resources().registerPattern(\"db/*\");\r\n    hints.resources().registerPattern(\"messages/*\");\r\n    hints.resources().registerPattern(\"mysql-default-conf\");\r\n    hints.serialization().registerType(BaseEntity.class);\r\n    hints.serialization().registerType(Person.class);\r\n    hints.serialization().registerType(Vet.class);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.CacheConfiguration.petclinicCacheConfigurationCustomizer()",
+    "name": "petclinicCacheConfigurationCustomizer",
+    "className": "CacheConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "JCacheManagerCustomizer",
+    "params": "[]",
+    "body": "@Bean\r\npublic JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {\r\n    return cm -\u003e cm.createCache(\"vets\", cacheConfiguration());\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.system.CacheConfiguration.cacheConfiguration()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.CacheConfiguration.cacheConfiguration()",
+    "name": "cacheConfiguration",
+    "className": "CacheConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "javax.cache.configuration.Configuration\u003cObject,Object\u003e",
+    "params": "[]",
+    "body": "private javax.cache.configuration.Configuration\u003cObject, Object\u003e cacheConfiguration() {\r\n    return new MutableConfiguration\u003c\u003e().setStatisticsEnabled(true);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.CrashController.triggerException()",
+    "name": "triggerException",
+    "className": "CrashController",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/oups\")\r\npublic String triggerException() {\r\n    throw new RuntimeException(\"Expected: controller used to showcase what \" + \"happens when an exception is thrown\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.WebConfiguration.localeResolver()",
+    "name": "localeResolver",
+    "className": "WebConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "LocaleResolver",
+    "params": "[]",
+    "body": "@Bean\r\npublic LocaleResolver localeResolver() {\r\n    SessionLocaleResolver resolver \u003d new SessionLocaleResolver();\r\n    resolver.setDefaultLocale(Locale.ENGLISH);\r\n    return resolver;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.WebConfiguration.localeChangeInterceptor()",
+    "name": "localeChangeInterceptor",
+    "className": "WebConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "LocaleChangeInterceptor",
+    "params": "[]",
+    "body": "@Bean\r\npublic LocaleChangeInterceptor localeChangeInterceptor() {\r\n    LocaleChangeInterceptor interceptor \u003d new LocaleChangeInterceptor();\r\n    interceptor.setParamName(\"lang\");\r\n    return interceptor;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.WebConfiguration.addInterceptors(InterceptorRegistry registry)",
+    "name": "addInterceptors",
+    "className": "WebConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "void",
+    "params": "[InterceptorRegistry registry]",
+    "body": "@Override\r\npublic void addInterceptors(InterceptorRegistry registry) {\r\n    registry.addInterceptor(localeChangeInterceptor());\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.system.WebConfiguration.localeChangeInterceptor()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.WelcomeController.welcome()",
+    "name": "welcome",
+    "className": "WelcomeController",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "String",
+    "params": "[]",
+    "body": "@GetMapping(\"/\")\r\npublic String welcome() {\r\n    return \"welcome\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal()",
+    "name": "getSpecialtiesInternal",
+    "className": "Vet",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Set\u003cSpecialty\u003e",
+    "params": "[]",
+    "body": "protected Set\u003cSpecialty\u003e getSpecialtiesInternal() {\r\n    if (this.specialties \u003d\u003d null) {\r\n        this.specialties \u003d new HashSet\u003c\u003e();\r\n    }\r\n    return this.specialties;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.getSpecialties()",
+    "name": "getSpecialties",
+    "className": "Vet",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "List\u003cSpecialty\u003e",
+    "params": "[]",
+    "body": "@XmlElement\r\npublic List\u003cSpecialty\u003e getSpecialties() {\r\n    return getSpecialtiesInternal().stream().sorted(Comparator.comparing(NamedEntity::getName)).collect(Collectors.toList());\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal()",
+      "java.util.Comparator.comparing(java.util.function.Function\u003c? super T, ? extends U\u003e)",
+      "java.util.stream.Collectors.toList()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.getNrOfSpecialties()",
+    "name": "getNrOfSpecialties",
+    "className": "Vet",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "int",
+    "params": "[]",
+    "body": "public int getNrOfSpecialties() {\r\n    return getSpecialtiesInternal().size();\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.addSpecialty(Specialty specialty)",
+    "name": "addSpecialty",
+    "className": "Vet",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "void",
+    "params": "[Specialty specialty]",
+    "body": "public void addSpecialty(Specialty specialty) {\r\n    getSpecialtiesInternal().add(specialty);\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetController.showVetList(@RequestParam(defaultValue \u003d \"1\") int page, Model model)",
+    "name": "showVetList",
+    "className": "VetController",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "String",
+    "params": "[@RequestParam(defaultValue \u003d \"1\") int page, Model model]",
+    "body": "@GetMapping(\"/vets.html\")\r\npublic String showVetList(@RequestParam(defaultValue \u003d \"1\") int page, Model model) {\r\n    Vets vets \u003d new Vets();\r\n    Page\u003cVet\u003e paginated \u003d findPaginated(page);\r\n    vets.getVetList().addAll(paginated.toList());\r\n    return addPaginationModel(page, paginated, model);\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.VetController.findPaginated(int)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetController.addPaginationModel(int page, Page\u003cVet\u003e paginated, Model model)",
+    "name": "addPaginationModel",
+    "className": "VetController",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "String",
+    "params": "[int page, Page\u003cVet\u003e paginated, Model model]",
+    "body": "private String addPaginationModel(int page, Page\u003cVet\u003e paginated, Model model) {\r\n    List\u003cVet\u003e listVets \u003d paginated.getContent();\r\n    model.addAttribute(\"currentPage\", page);\r\n    model.addAttribute(\"totalPages\", paginated.getTotalPages());\r\n    model.addAttribute(\"totalItems\", paginated.getTotalElements());\r\n    model.addAttribute(\"listVets\", listVets);\r\n    return \"vets/vetList\";\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetController.findPaginated(int page)",
+    "name": "findPaginated",
+    "className": "VetController",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Page\u003cVet\u003e",
+    "params": "[int page]",
+    "body": "private Page\u003cVet\u003e findPaginated(int page) {\r\n    int pageSize \u003d 5;\r\n    Pageable pageable \u003d PageRequest.of(page - 1, pageSize);\r\n    return vetRepository.findAll(pageable);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetController.showResourcesVetList()",
+    "name": "showResourcesVetList",
+    "className": "VetController",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Vets",
+    "params": "[]",
+    "body": "@GetMapping({ \"/vets\" })\r\n@ResponseBody\r\npublic Vets showResourcesVetList() {\r\n    Vets vets \u003d new Vets();\r\n    vets.getVetList().addAll(this.vetRepository.findAll());\r\n    return vets;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetRepository.findAll()",
+    "name": "findAll",
+    "className": "VetRepository",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Collection\u003cVet\u003e",
+    "params": "[]",
+    "body": "@Transactional(readOnly \u003d true)\r\n@Cacheable(\"vets\")\r\nCollection\u003cVet\u003e findAll() throws DataAccessException;",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetRepository.findAll(Pageable pageable)",
+    "name": "findAll",
+    "className": "VetRepository",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Page\u003cVet\u003e",
+    "params": "[Pageable pageable]",
+    "body": "@Transactional(readOnly \u003d true)\r\n@Cacheable(\"vets\")\r\nPage\u003cVet\u003e findAll(Pageable pageable) throws DataAccessException;",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.Vets.getVetList()",
+    "name": "getVetList",
+    "className": "Vets",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "List\u003cVet\u003e",
+    "params": "[]",
+    "body": "@XmlElement\r\npublic List\u003cVet\u003e getVetList() {\r\n    if (vets \u003d\u003d null) {\r\n        vets \u003d new ArrayList\u003c\u003e();\r\n    }\r\n    return vets;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.ValidatorTests.createValidator()",
+    "name": "createValidator",
+    "className": "ValidatorTests",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "Validator",
+    "params": "[]",
+    "body": "private Validator createValidator() {\r\n    LocalValidatorFactoryBean localValidatorFactoryBean \u003d new LocalValidatorFactoryBean();\r\n    localValidatorFactoryBean.afterPropertiesSet();\r\n    return localValidatorFactoryBean;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.model.ValidatorTests.shouldNotValidateWhenFirstNameEmpty()",
+    "name": "shouldNotValidateWhenFirstNameEmpty",
+    "className": "ValidatorTests",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldNotValidateWhenFirstNameEmpty() {\r\n    LocaleContextHolder.setLocale(Locale.ENGLISH);\r\n    Person person \u003d new Person();\r\n    person.setFirstName(\"\");\r\n    person.setLastName(\"smith\");\r\n    Validator validator \u003d createValidator();\r\n    Set\u003cConstraintViolation\u003cPerson\u003e\u003e constraintViolations \u003d validator.validate(person);\r\n    assertThat(constraintViolations).hasSize(1);\r\n    ConstraintViolation\u003cPerson\u003e violation \u003d constraintViolations.iterator().next();\r\n    assertThat(violation.getPropertyPath()).hasToString(\"firstName\");\r\n    assertThat(violation.getMessage()).isEqualTo(\"must not be blank\");\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.model.ValidatorTests.createValidator()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.MySqlIntegrationTests.testFindAll()",
+    "name": "testFindAll",
+    "className": "MySqlIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testFindAll() {\r\n    vets.findAll();\r\n    vets.findAll();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.MySqlIntegrationTests.testOwnerDetails()",
+    "name": "testOwnerDetails",
+    "className": "MySqlIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testOwnerDetails() {\r\n    RestTemplate template \u003d builder.rootUri(\"http://localhost:\" + port).build();\r\n    ResponseEntity\u003cString\u003e result \u003d template.exchange(RequestEntity.get(\"/owners/1\").build(), String.class);\r\n    assertThat(result.getStatusCode()).isEqualTo(HttpStatus.OK);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.MysqlTestApplication.container()",
+    "name": "container",
+    "className": "MysqlTestApplication",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "MySQLContainer\u003c?\u003e",
+    "params": "[]",
+    "body": "@ServiceConnection\r\n@Profile(\"mysql\")\r\n@Bean\r\nstatic MySQLContainer\u003c?\u003e container() {\r\n    return new MySQLContainer\u003c\u003e(DockerImageName.parse(\"mysql:9.2\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.MysqlTestApplication.main(String() args)",
+    "name": "main",
+    "className": "MysqlTestApplication",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[String[] args]",
+    "body": "public static void main(String[] args) {\r\n    SpringApplication.run(PetClinicApplication.class, \"--spring.profiles.active\u003dmysql\", \"--spring.docker.compose.enabled\u003dfalse\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.george()",
+    "name": "george",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "Owner",
+    "params": "[]",
+    "body": "private Owner george() {\r\n    Owner george \u003d new Owner();\r\n    george.setId(TEST_OWNER_ID);\r\n    george.setFirstName(\"George\");\r\n    george.setLastName(\"Franklin\");\r\n    george.setAddress(\"110 W. Liberty St.\");\r\n    george.setCity(\"Madison\");\r\n    george.setTelephone(\"6085551023\");\r\n    Pet max \u003d new Pet();\r\n    PetType dog \u003d new PetType();\r\n    dog.setName(\"dog\");\r\n    max.setType(dog);\r\n    max.setName(\"Max\");\r\n    max.setBirthDate(LocalDate.now());\r\n    george.addPet(max);\r\n    max.setId(1);\r\n    return george;\r\n}",
+    "calls": [
+      "java.time.LocalDate.now()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.setup()",
+    "name": "setup",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@BeforeEach\r\nvoid setup() {\r\n    Owner george \u003d george();\r\n    given(this.owners.findByLastNameStartingWith(eq(\"Franklin\"), any(Pageable.class))).willReturn(new PageImpl\u003c\u003e(List.of(george)));\r\n    given(this.owners.findById(TEST_OWNER_ID)).willReturn(Optional.of(george));\r\n    Visit visit \u003d new Visit();\r\n    visit.setDate(LocalDate.now());\r\n    george.getPet(\"Max\").getVisits().add(visit);\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.OwnerControllerTests.george()",
+      "java.time.LocalDate.now()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testInitCreationForm()",
+    "name": "testInitCreationForm",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testInitCreationForm() throws Exception {\r\n    mockMvc.perform(get(\"/owners/new\")).andExpect(status().isOk()).andExpect(model().attributeExists(\"owner\")).andExpect(view().name(\"owners/createOrUpdateOwnerForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessCreationFormSuccess()",
+    "name": "testProcessCreationFormSuccess",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormSuccess() throws Exception {\r\n    mockMvc.perform(post(\"/owners/new\").param(\"firstName\", \"Joe\").param(\"lastName\", \"Bloggs\").param(\"address\", \"123 Caramel Street\").param(\"city\", \"London\").param(\"telephone\", \"1316761638\")).andExpect(status().is3xxRedirection());\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessCreationFormHasErrors()",
+    "name": "testProcessCreationFormHasErrors",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormHasErrors() throws Exception {\r\n    mockMvc.perform(post(\"/owners/new\").param(\"firstName\", \"Joe\").param(\"lastName\", \"Bloggs\").param(\"city\", \"London\")).andExpect(status().isOk()).andExpect(model().attributeHasErrors(\"owner\")).andExpect(model().attributeHasFieldErrors(\"owner\", \"address\")).andExpect(model().attributeHasFieldErrors(\"owner\", \"telephone\")).andExpect(view().name(\"owners/createOrUpdateOwnerForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testInitFindForm()",
+    "name": "testInitFindForm",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testInitFindForm() throws Exception {\r\n    mockMvc.perform(get(\"/owners/find\")).andExpect(status().isOk()).andExpect(model().attributeExists(\"owner\")).andExpect(view().name(\"owners/findOwners\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessFindFormSuccess()",
+    "name": "testProcessFindFormSuccess",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessFindFormSuccess() throws Exception {\r\n    Page\u003cOwner\u003e tasks \u003d new PageImpl\u003c\u003e(List.of(george(), new Owner()));\r\n    when(this.owners.findByLastNameStartingWith(anyString(), any(Pageable.class))).thenReturn(tasks);\r\n    mockMvc.perform(get(\"/owners?page\u003d1\")).andExpect(status().isOk()).andExpect(view().name(\"owners/ownersList\"));\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.OwnerControllerTests.george()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessFindFormByLastName()",
+    "name": "testProcessFindFormByLastName",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessFindFormByLastName() throws Exception {\r\n    Page\u003cOwner\u003e tasks \u003d new PageImpl\u003c\u003e(List.of(george()));\r\n    when(this.owners.findByLastNameStartingWith(eq(\"Franklin\"), any(Pageable.class))).thenReturn(tasks);\r\n    mockMvc.perform(get(\"/owners?page\u003d1\").param(\"lastName\", \"Franklin\")).andExpect(status().is3xxRedirection()).andExpect(view().name(\"redirect:/owners/\" + TEST_OWNER_ID));\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.OwnerControllerTests.george()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessFindFormNoOwnersFound()",
+    "name": "testProcessFindFormNoOwnersFound",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessFindFormNoOwnersFound() throws Exception {\r\n    Page\u003cOwner\u003e tasks \u003d new PageImpl\u003c\u003e(List.of());\r\n    when(this.owners.findByLastNameStartingWith(eq(\"Unknown Surname\"), any(Pageable.class))).thenReturn(tasks);\r\n    mockMvc.perform(get(\"/owners?page\u003d1\").param(\"lastName\", \"Unknown Surname\")).andExpect(status().isOk()).andExpect(model().attributeHasFieldErrors(\"owner\", \"lastName\")).andExpect(model().attributeHasFieldErrorCode(\"owner\", \"lastName\", \"notFound\")).andExpect(view().name(\"owners/findOwners\"));\r\n}",
+    "calls": [
+      "java.util.List.of()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testInitUpdateOwnerForm()",
+    "name": "testInitUpdateOwnerForm",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testInitUpdateOwnerForm() throws Exception {\r\n    mockMvc.perform(get(\"/owners/{ownerId}/edit\", TEST_OWNER_ID)).andExpect(status().isOk()).andExpect(model().attributeExists(\"owner\")).andExpect(model().attribute(\"owner\", hasProperty(\"lastName\", is(\"Franklin\")))).andExpect(model().attribute(\"owner\", hasProperty(\"firstName\", is(\"George\")))).andExpect(model().attribute(\"owner\", hasProperty(\"address\", is(\"110 W. Liberty St.\")))).andExpect(model().attribute(\"owner\", hasProperty(\"city\", is(\"Madison\")))).andExpect(model().attribute(\"owner\", hasProperty(\"telephone\", is(\"6085551023\")))).andExpect(view().name(\"owners/createOrUpdateOwnerForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormSuccess()",
+    "name": "testProcessUpdateOwnerFormSuccess",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessUpdateOwnerFormSuccess() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/edit\", TEST_OWNER_ID).param(\"firstName\", \"Joe\").param(\"lastName\", \"Bloggs\").param(\"address\", \"123 Caramel Street\").param(\"city\", \"London\").param(\"telephone\", \"1616291589\")).andExpect(status().is3xxRedirection()).andExpect(view().name(\"redirect:/owners/{ownerId}\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormUnchangedSuccess()",
+    "name": "testProcessUpdateOwnerFormUnchangedSuccess",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessUpdateOwnerFormUnchangedSuccess() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/edit\", TEST_OWNER_ID)).andExpect(status().is3xxRedirection()).andExpect(view().name(\"redirect:/owners/{ownerId}\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormHasErrors()",
+    "name": "testProcessUpdateOwnerFormHasErrors",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessUpdateOwnerFormHasErrors() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/edit\", TEST_OWNER_ID).param(\"firstName\", \"Joe\").param(\"lastName\", \"Bloggs\").param(\"address\", \"\").param(\"telephone\", \"\")).andExpect(status().isOk()).andExpect(model().attributeHasErrors(\"owner\")).andExpect(model().attributeHasFieldErrors(\"owner\", \"address\")).andExpect(model().attributeHasFieldErrors(\"owner\", \"telephone\")).andExpect(view().name(\"owners/createOrUpdateOwnerForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testShowOwner()",
+    "name": "testShowOwner",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testShowOwner() throws Exception {\r\n    mockMvc.perform(get(\"/owners/{ownerId}\", TEST_OWNER_ID)).andExpect(status().isOk()).andExpect(model().attribute(\"owner\", hasProperty(\"lastName\", is(\"Franklin\")))).andExpect(model().attribute(\"owner\", hasProperty(\"firstName\", is(\"George\")))).andExpect(model().attribute(\"owner\", hasProperty(\"address\", is(\"110 W. Liberty St.\")))).andExpect(model().attribute(\"owner\", hasProperty(\"city\", is(\"Madison\")))).andExpect(model().attribute(\"owner\", hasProperty(\"telephone\", is(\"6085551023\")))).andExpect(model().attribute(\"owner\", hasProperty(\"pets\", not(empty())))).andExpect(model().attribute(\"owner\", hasProperty(\"pets\", hasItem(hasProperty(\"visits\", hasSize(greaterThan(0))))))).andExpect(view().name(\"owners/ownerDetails\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormWithIdMismatch()",
+    "name": "testProcessUpdateOwnerFormWithIdMismatch",
+    "className": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\npublic void testProcessUpdateOwnerFormWithIdMismatch() throws Exception {\r\n    int pathOwnerId \u003d 1;\r\n    Owner owner \u003d new Owner();\r\n    owner.setId(2);\r\n    owner.setFirstName(\"John\");\r\n    owner.setLastName(\"Doe\");\r\n    owner.setAddress(\"Center Street\");\r\n    owner.setCity(\"New York\");\r\n    owner.setTelephone(\"0123456789\");\r\n    when(owners.findById(pathOwnerId)).thenReturn(Optional.of(owner));\r\n    mockMvc.perform(MockMvcRequestBuilders.post(\"/owners/{ownerId}/edit\", pathOwnerId).flashAttr(\"owner\", owner)).andExpect(status().is3xxRedirection()).andExpect(redirectedUrl(\"/owners/\" + pathOwnerId + \"/edit\")).andExpect(flash().attributeExists(\"error\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.setup()",
+    "name": "setup",
+    "className": "PetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@BeforeEach\r\nvoid setup() {\r\n    PetType cat \u003d new PetType();\r\n    cat.setId(3);\r\n    cat.setName(\"hamster\");\r\n    given(this.types.findPetTypes()).willReturn(List.of(cat));\r\n    Owner owner \u003d new Owner();\r\n    Pet pet \u003d new Pet();\r\n    Pet dog \u003d new Pet();\r\n    owner.addPet(pet);\r\n    owner.addPet(dog);\r\n    pet.setId(TEST_PET_ID);\r\n    dog.setId(TEST_PET_ID + 1);\r\n    pet.setName(\"petty\");\r\n    dog.setName(\"doggy\");\r\n    given(this.owners.findById(TEST_OWNER_ID)).willReturn(Optional.of(owner));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.testInitCreationForm()",
+    "name": "testInitCreationForm",
+    "className": "PetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testInitCreationForm() throws Exception {\r\n    mockMvc.perform(get(\"/owners/{ownerId}/pets/new\", TEST_OWNER_ID)).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdatePetForm\")).andExpect(model().attributeExists(\"pet\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessCreationFormSuccess()",
+    "name": "testProcessCreationFormSuccess",
+    "className": "PetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormSuccess() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/new\", TEST_OWNER_ID).param(\"name\", \"Betty\").param(\"type\", \"hamster\").param(\"birthDate\", \"2015-02-12\")).andExpect(status().is3xxRedirection()).andExpect(view().name(\"redirect:/owners/{ownerId}\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessCreationFormHasErrors.testProcessCreationFormWithBlankName()",
+    "name": "testProcessCreationFormWithBlankName",
+    "className": "ProcessCreationFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormWithBlankName() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/new\", TEST_OWNER_ID).param(\"name\", \"\\t \\n\").param(\"birthDate\", \"2015-02-12\")).andExpect(model().attributeHasNoErrors(\"owner\")).andExpect(model().attributeHasErrors(\"pet\")).andExpect(model().attributeHasFieldErrors(\"pet\", \"name\")).andExpect(model().attributeHasFieldErrorCode(\"pet\", \"name\", \"required\")).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessCreationFormHasErrors.testProcessCreationFormWithDuplicateName()",
+    "name": "testProcessCreationFormWithDuplicateName",
+    "className": "ProcessCreationFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormWithDuplicateName() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/new\", TEST_OWNER_ID).param(\"name\", \"petty\").param(\"birthDate\", \"2015-02-12\")).andExpect(model().attributeHasNoErrors(\"owner\")).andExpect(model().attributeHasErrors(\"pet\")).andExpect(model().attributeHasFieldErrors(\"pet\", \"name\")).andExpect(model().attributeHasFieldErrorCode(\"pet\", \"name\", \"duplicate\")).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessCreationFormHasErrors.testProcessCreationFormWithMissingPetType()",
+    "name": "testProcessCreationFormWithMissingPetType",
+    "className": "ProcessCreationFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormWithMissingPetType() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/new\", TEST_OWNER_ID).param(\"name\", \"Betty\").param(\"birthDate\", \"2015-02-12\")).andExpect(model().attributeHasNoErrors(\"owner\")).andExpect(model().attributeHasErrors(\"pet\")).andExpect(model().attributeHasFieldErrors(\"pet\", \"type\")).andExpect(model().attributeHasFieldErrorCode(\"pet\", \"type\", \"required\")).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessCreationFormHasErrors.testProcessCreationFormWithInvalidBirthDate()",
+    "name": "testProcessCreationFormWithInvalidBirthDate",
+    "className": "ProcessCreationFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessCreationFormWithInvalidBirthDate() throws Exception {\r\n    LocalDate currentDate \u003d LocalDate.now();\r\n    String futureBirthDate \u003d currentDate.plusMonths(1).toString();\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/new\", TEST_OWNER_ID).param(\"name\", \"Betty\").param(\"birthDate\", futureBirthDate)).andExpect(model().attributeHasNoErrors(\"owner\")).andExpect(model().attributeHasErrors(\"pet\")).andExpect(model().attributeHasFieldErrors(\"pet\", \"birthDate\")).andExpect(model().attributeHasFieldErrorCode(\"pet\", \"birthDate\", \"typeMismatch.birthDate\")).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": [
+      "java.time.LocalDate.now()",
+      "java.time.LocalDate.toString()",
+      "java.time.LocalDate.plusMonths(long)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessCreationFormHasErrors.testInitUpdateForm()",
+    "name": "testInitUpdateForm",
+    "className": "ProcessCreationFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testInitUpdateForm() throws Exception {\r\n    mockMvc.perform(get(\"/owners/{ownerId}/pets/{petId}/edit\", TEST_OWNER_ID, TEST_PET_ID)).andExpect(status().isOk()).andExpect(model().attributeExists(\"pet\")).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessUpdateFormSuccess()",
+    "name": "testProcessUpdateFormSuccess",
+    "className": "PetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessUpdateFormSuccess() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/{petId}/edit\", TEST_OWNER_ID, TEST_PET_ID).param(\"name\", \"Betty\").param(\"type\", \"hamster\").param(\"birthDate\", \"2015-02-12\")).andExpect(status().is3xxRedirection()).andExpect(view().name(\"redirect:/owners/{ownerId}\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessUpdateFormHasErrors.testProcessUpdateFormWithInvalidBirthDate()",
+    "name": "testProcessUpdateFormWithInvalidBirthDate",
+    "className": "ProcessUpdateFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessUpdateFormWithInvalidBirthDate() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/{petId}/edit\", TEST_OWNER_ID, TEST_PET_ID).param(\"name\", \" \").param(\"birthDate\", \"2015/02/12\")).andExpect(model().attributeHasNoErrors(\"owner\")).andExpect(model().attributeHasErrors(\"pet\")).andExpect(model().attributeHasFieldErrors(\"pet\", \"birthDate\")).andExpect(model().attributeHasFieldErrorCode(\"pet\", \"birthDate\", \"typeMismatch\")).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ProcessUpdateFormHasErrors.testProcessUpdateFormWithBlankName()",
+    "name": "testProcessUpdateFormWithBlankName",
+    "className": "ProcessUpdateFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessUpdateFormWithBlankName() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/{petId}/edit\", TEST_OWNER_ID, TEST_PET_ID).param(\"name\", \"  \").param(\"birthDate\", \"2015-02-12\")).andExpect(model().attributeHasNoErrors(\"owner\")).andExpect(model().attributeHasErrors(\"pet\")).andExpect(model().attributeHasFieldErrors(\"pet\", \"name\")).andExpect(model().attributeHasFieldErrorCode(\"pet\", \"name\", \"required\")).andExpect(view().name(\"pets/createOrUpdatePetForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.setup()",
+    "name": "setup",
+    "className": "PetTypeFormatterTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@BeforeEach\r\nvoid setup() {\r\n    this.petTypeFormatter \u003d new PetTypeFormatter(types);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.testPrint()",
+    "name": "testPrint",
+    "className": "PetTypeFormatterTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testPrint() {\r\n    PetType petType \u003d new PetType();\r\n    petType.setName(\"Hamster\");\r\n    String petTypeName \u003d this.petTypeFormatter.print(petType, Locale.ENGLISH);\r\n    assertThat(petTypeName).isEqualTo(\"Hamster\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.shouldParse()",
+    "name": "shouldParse",
+    "className": "PetTypeFormatterTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldParse() throws ParseException {\r\n    given(types.findPetTypes()).willReturn(makePetTypes());\r\n    PetType petType \u003d petTypeFormatter.parse(\"Bird\", Locale.ENGLISH);\r\n    assertThat(petType.getName()).isEqualTo(\"Bird\");\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.makePetTypes()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.shouldThrowParseException()",
+    "name": "shouldThrowParseException",
+    "className": "PetTypeFormatterTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldThrowParseException() {\r\n    given(types.findPetTypes()).willReturn(makePetTypes());\r\n    Assertions.assertThrows(ParseException.class, () -\u003e {\r\n        petTypeFormatter.parse(\"Fish\", Locale.ENGLISH);\r\n    });\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.makePetTypes()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.makePetTypes()",
+    "name": "makePetTypes",
+    "className": "PetTypeFormatterTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "List\u003cPetType\u003e",
+    "params": "[]",
+    "body": "private List\u003cPetType\u003e makePetTypes() {\r\n    List\u003cPetType\u003e petTypes \u003d new ArrayList\u003c\u003e();\r\n    petTypes.add(new PetType() {\r\n\r\n        {\r\n            setName(\"Dog\");\r\n        }\r\n    });\r\n    petTypes.add(new PetType() {\r\n\r\n        {\r\n            setName(\"Bird\");\r\n        }\r\n    });\r\n    return petTypes;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.setUp()",
+    "name": "setUp",
+    "className": "PetValidatorTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@BeforeEach\r\nvoid setUp() {\r\n    petValidator \u003d new PetValidator();\r\n    pet \u003d new Pet();\r\n    petType \u003d new PetType();\r\n    errors \u003d new MapBindingResult(new HashMap\u003c\u003e(), \"pet\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.testValidate()",
+    "name": "testValidate",
+    "className": "PetValidatorTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testValidate() {\r\n    petType.setName(petTypeName);\r\n    pet.setName(petName);\r\n    pet.setType(petType);\r\n    pet.setBirthDate(petBirthDate);\r\n    petValidator.validate(pet, errors);\r\n    assertFalse(errors.hasErrors());\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ValidateHasErrors.testValidateWithInvalidPetName()",
+    "name": "testValidateWithInvalidPetName",
+    "className": "ValidateHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testValidateWithInvalidPetName() {\r\n    petType.setName(petTypeName);\r\n    pet.setName(\"\");\r\n    pet.setType(petType);\r\n    pet.setBirthDate(petBirthDate);\r\n    petValidator.validate(pet, errors);\r\n    assertTrue(errors.hasFieldErrors(\"name\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ValidateHasErrors.testValidateWithInvalidPetType()",
+    "name": "testValidateWithInvalidPetType",
+    "className": "ValidateHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testValidateWithInvalidPetType() {\r\n    pet.setName(petName);\r\n    pet.setType(null);\r\n    pet.setBirthDate(petBirthDate);\r\n    petValidator.validate(pet, errors);\r\n    assertTrue(errors.hasFieldErrors(\"type\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.ValidateHasErrors.testValidateWithInvalidBirthDate()",
+    "name": "testValidateWithInvalidBirthDate",
+    "className": "ValidateHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testValidateWithInvalidBirthDate() {\r\n    petType.setName(petTypeName);\r\n    pet.setName(petName);\r\n    pet.setType(petType);\r\n    pet.setBirthDate(null);\r\n    petValidator.validate(pet, errors);\r\n    assertTrue(errors.hasFieldErrors(\"birthDate\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.init()",
+    "name": "init",
+    "className": "VisitControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@BeforeEach\r\nvoid init() {\r\n    Owner owner \u003d new Owner();\r\n    Pet pet \u003d new Pet();\r\n    owner.addPet(pet);\r\n    pet.setId(TEST_PET_ID);\r\n    given(this.owners.findById(TEST_OWNER_ID)).willReturn(Optional.of(owner));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.testInitNewVisitForm()",
+    "name": "testInitNewVisitForm",
+    "className": "VisitControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testInitNewVisitForm() throws Exception {\r\n    mockMvc.perform(get(\"/owners/{ownerId}/pets/{petId}/visits/new\", TEST_OWNER_ID, TEST_PET_ID)).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdateVisitForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.testProcessNewVisitFormSuccess()",
+    "name": "testProcessNewVisitFormSuccess",
+    "className": "VisitControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessNewVisitFormSuccess() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/{petId}/visits/new\", TEST_OWNER_ID, TEST_PET_ID).param(\"name\", \"George\").param(\"description\", \"Visit Description\")).andExpect(status().is3xxRedirection()).andExpect(view().name(\"redirect:/owners/{ownerId}\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.testProcessNewVisitFormHasErrors()",
+    "name": "testProcessNewVisitFormHasErrors",
+    "className": "VisitControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testProcessNewVisitFormHasErrors() throws Exception {\r\n    mockMvc.perform(post(\"/owners/{ownerId}/pets/{petId}/visits/new\", TEST_OWNER_ID, TEST_PET_ID).param(\"name\", \"George\")).andExpect(model().attributeHasErrors(\"visit\")).andExpect(status().isOk()).andExpect(view().name(\"pets/createOrUpdateVisitForm\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.PetClinicIntegrationTests.testFindAll()",
+    "name": "testFindAll",
+    "className": "PetClinicIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testFindAll() {\r\n    vets.findAll();\r\n    vets.findAll();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.PetClinicIntegrationTests.testOwnerDetails()",
+    "name": "testOwnerDetails",
+    "className": "PetClinicIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testOwnerDetails() {\r\n    RestTemplate template \u003d builder.rootUri(\"http://localhost:\" + port).build();\r\n    ResponseEntity\u003cString\u003e result \u003d template.exchange(RequestEntity.get(\"/owners/1\").build(), String.class);\r\n    assertThat(result.getStatusCode()).isEqualTo(HttpStatus.OK);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.PetClinicIntegrationTests.main(String() args)",
+    "name": "main",
+    "className": "PetClinicIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "returnType": "void",
+    "params": "[String[] args]",
+    "body": "public static void main(String[] args) {\r\n    SpringApplication.run(PetClinicApplication.class, args);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindOwnersByLastName()",
+    "name": "shouldFindOwnersByLastName",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldFindOwnersByLastName() {\r\n    Page\u003cOwner\u003e owners \u003d this.owners.findByLastNameStartingWith(\"Davis\", pageable);\r\n    assertThat(owners).hasSize(2);\r\n    owners \u003d this.owners.findByLastNameStartingWith(\"Daviss\", pageable);\r\n    assertThat(owners).isEmpty();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindSingleOwnerWithPet()",
+    "name": "shouldFindSingleOwnerWithPet",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldFindSingleOwnerWithPet() {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(1);\r\n    assertThat(optionalOwner).isPresent();\r\n    Owner owner \u003d optionalOwner.get();\r\n    assertThat(owner.getLastName()).startsWith(\"Franklin\");\r\n    assertThat(owner.getPets()).hasSize(1);\r\n    assertThat(owner.getPets().get(0).getType()).isNotNull();\r\n    assertThat(owner.getPets().get(0).getType().getName()).isEqualTo(\"cat\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertOwner()",
+    "name": "shouldInsertOwner",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\n@Transactional\r\nvoid shouldInsertOwner() {\r\n    Page\u003cOwner\u003e owners \u003d this.owners.findByLastNameStartingWith(\"Schultz\", pageable);\r\n    int found \u003d (int) owners.getTotalElements();\r\n    Owner owner \u003d new Owner();\r\n    owner.setFirstName(\"Sam\");\r\n    owner.setLastName(\"Schultz\");\r\n    owner.setAddress(\"4, Evans Street\");\r\n    owner.setCity(\"Wollongong\");\r\n    owner.setTelephone(\"4444444444\");\r\n    this.owners.save(owner);\r\n    assertThat(owner.getId()).isNotZero();\r\n    owners \u003d this.owners.findByLastNameStartingWith(\"Schultz\", pageable);\r\n    assertThat(owners.getTotalElements()).isEqualTo(found + 1);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldUpdateOwner()",
+    "name": "shouldUpdateOwner",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\n@Transactional\r\nvoid shouldUpdateOwner() {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(1);\r\n    assertThat(optionalOwner).isPresent();\r\n    Owner owner \u003d optionalOwner.get();\r\n    String oldLastName \u003d owner.getLastName();\r\n    String newLastName \u003d oldLastName + \"X\";\r\n    owner.setLastName(newLastName);\r\n    this.owners.save(owner);\r\n    optionalOwner \u003d this.owners.findById(1);\r\n    assertThat(optionalOwner).isPresent();\r\n    owner \u003d optionalOwner.get();\r\n    assertThat(owner.getLastName()).isEqualTo(newLastName);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindAllPetTypes()",
+    "name": "shouldFindAllPetTypes",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldFindAllPetTypes() {\r\n    Collection\u003cPetType\u003e petTypes \u003d this.types.findPetTypes();\r\n    PetType petType1 \u003d EntityUtils.getById(petTypes, PetType.class, 1);\r\n    assertThat(petType1.getName()).isEqualTo(\"cat\");\r\n    PetType petType4 \u003d EntityUtils.getById(petTypes, PetType.class, 4);\r\n    assertThat(petType4.getName()).isEqualTo(\"snake\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertPetIntoDatabaseAndGenerateId()",
+    "name": "shouldInsertPetIntoDatabaseAndGenerateId",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\n@Transactional\r\nvoid shouldInsertPetIntoDatabaseAndGenerateId() {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(6);\r\n    assertThat(optionalOwner).isPresent();\r\n    Owner owner6 \u003d optionalOwner.get();\r\n    int found \u003d owner6.getPets().size();\r\n    Pet pet \u003d new Pet();\r\n    pet.setName(\"bowser\");\r\n    Collection\u003cPetType\u003e types \u003d this.types.findPetTypes();\r\n    pet.setType(EntityUtils.getById(types, PetType.class, 2));\r\n    pet.setBirthDate(LocalDate.now());\r\n    owner6.addPet(pet);\r\n    assertThat(owner6.getPets()).hasSize(found + 1);\r\n    this.owners.save(owner6);\r\n    optionalOwner \u003d this.owners.findById(6);\r\n    assertThat(optionalOwner).isPresent();\r\n    owner6 \u003d optionalOwner.get();\r\n    assertThat(owner6.getPets()).hasSize(found + 1);\r\n    pet \u003d owner6.getPet(\"bowser\");\r\n    assertThat(pet.getId()).isNotNull();\r\n}",
+    "calls": [
+      "java.time.LocalDate.now()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldUpdatePetName()",
+    "name": "shouldUpdatePetName",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\n@Transactional\r\nvoid shouldUpdatePetName() {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(6);\r\n    assertThat(optionalOwner).isPresent();\r\n    Owner owner6 \u003d optionalOwner.get();\r\n    Pet pet7 \u003d owner6.getPet(7);\r\n    String oldName \u003d pet7.getName();\r\n    String newName \u003d oldName + \"X\";\r\n    pet7.setName(newName);\r\n    this.owners.save(owner6);\r\n    optionalOwner \u003d this.owners.findById(6);\r\n    assertThat(optionalOwner).isPresent();\r\n    owner6 \u003d optionalOwner.get();\r\n    pet7 \u003d owner6.getPet(7);\r\n    assertThat(pet7.getName()).isEqualTo(newName);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindVets()",
+    "name": "shouldFindVets",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldFindVets() {\r\n    Collection\u003cVet\u003e vets \u003d this.vets.findAll();\r\n    Vet vet \u003d EntityUtils.getById(vets, Vet.class, 3);\r\n    assertThat(vet.getLastName()).isEqualTo(\"Douglas\");\r\n    assertThat(vet.getNrOfSpecialties()).isEqualTo(2);\r\n    assertThat(vet.getSpecialties().get(0).getName()).isEqualTo(\"dentistry\");\r\n    assertThat(vet.getSpecialties().get(1).getName()).isEqualTo(\"surgery\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldAddNewVisitForPet()",
+    "name": "shouldAddNewVisitForPet",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\n@Transactional\r\nvoid shouldAddNewVisitForPet() {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(6);\r\n    assertThat(optionalOwner).isPresent();\r\n    Owner owner6 \u003d optionalOwner.get();\r\n    Pet pet7 \u003d owner6.getPet(7);\r\n    int found \u003d pet7.getVisits().size();\r\n    Visit visit \u003d new Visit();\r\n    visit.setDescription(\"test\");\r\n    owner6.addVisit(pet7.getId(), visit);\r\n    this.owners.save(owner6);\r\n    assertThat(pet7.getVisits()).hasSize(found + 1).allMatch(value -\u003e value.getId() !\u003d null);\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindVisitsByPetId()",
+    "name": "shouldFindVisitsByPetId",
+    "className": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid shouldFindVisitsByPetId() {\r\n    Optional\u003cOwner\u003e optionalOwner \u003d this.owners.findById(6);\r\n    assertThat(optionalOwner).isPresent();\r\n    Owner owner6 \u003d optionalOwner.get();\r\n    Pet pet7 \u003d owner6.getPet(7);\r\n    Collection\u003cVisit\u003e visits \u003d pet7.getVisits();\r\n    assertThat(visits).hasSize(2).element(0).extracting(Visit::getDate).isNotNull();\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.service.EntityUtils.getById(Collection\u003cT\u003e entities, Class\u003cT\u003e entityClass, int entityId)",
+    "name": "getById",
+    "className": "EntityUtils",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "returnType": "T",
+    "params": "[Collection\u003cT\u003e entities, Class\u003cT\u003e entityClass, int entityId]",
+    "body": "public static \u003cT extends BaseEntity\u003e T getById(Collection\u003cT\u003e entities, Class\u003cT\u003e entityClass, int entityId) throws ObjectRetrievalFailureException {\r\n    for (T entity : entities) {\r\n        if (entity.getId() \u003d\u003d entityId \u0026\u0026 entityClass.isInstance(entity)) {\r\n            return entity;\r\n        }\r\n    }\r\n    throw new ObjectRetrievalFailureException(entityClass, entityId);\r\n}",
+    "calls": [
+      "java.lang.Class.isInstance(java.lang.Object)"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.CrashControllerIntegrationTests.testTriggerExceptionJson()",
+    "name": "testTriggerExceptionJson",
+    "className": "CrashControllerIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testTriggerExceptionJson() {\r\n    ResponseEntity\u003cMap\u003cString, Object\u003e\u003e resp \u003d rest.exchange(RequestEntity.get(\"http://localhost:\" + port + \"/oups\").build(), new ParameterizedTypeReference\u003cMap\u003cString, Object\u003e\u003e() {\r\n    });\r\n    assertThat(resp).isNotNull();\r\n    assertThat(resp.getStatusCode()).isEqualTo(HttpStatus.INTERNAL_SERVER_ERROR);\r\n    assertThat(resp.getBody()).containsKey(\"timestamp\");\r\n    assertThat(resp.getBody()).containsKey(\"status\");\r\n    assertThat(resp.getBody()).containsKey(\"error\");\r\n    assertThat(resp.getBody()).containsEntry(\"message\", \"Expected: controller used to showcase what happens when an exception is thrown\");\r\n    assertThat(resp.getBody()).containsEntry(\"path\", \"/oups\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.CrashControllerIntegrationTests.testTriggerExceptionHtml()",
+    "name": "testTriggerExceptionHtml",
+    "className": "CrashControllerIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testTriggerExceptionHtml() {\r\n    HttpHeaders headers \u003d new HttpHeaders();\r\n    headers.setAccept(List.of(MediaType.TEXT_HTML));\r\n    ResponseEntity\u003cString\u003e resp \u003d rest.exchange(\"http://localhost:\" + port + \"/oups\", HttpMethod.GET, new HttpEntity\u003c\u003e(headers), String.class);\r\n    assertThat(resp).isNotNull();\r\n    assertThat(resp.getStatusCode()).isEqualTo(HttpStatus.INTERNAL_SERVER_ERROR);\r\n    assertThat(resp.getBody()).isNotNull();\r\n    assertThat(resp.getBody()).containsSubsequence(\"\u003cbody\u003e\", \"\u003ch2\u003e\", \"Something happened...\", \"\u003c/h2\u003e\", \"\u003cp\u003e\", \"Expected:\", \"controller\", \"used\", \"to\", \"showcase\", \"what\", \"happens\", \"when\", \"an\", \"exception\", \"is\", \"thrown\", \"\u003c/p\u003e\", \"\u003c/body\u003e\");\r\n    assertThat(resp.getBody()).doesNotContain(\"Whitelabel Error Page\", \"This application has no explicit mapping for\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.CrashControllerTests.testTriggerException()",
+    "name": "testTriggerException",
+    "className": "CrashControllerTests",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testTriggerException() {\r\n    assertThatExceptionOfType(RuntimeException.class).isThrownBy(() -\u003e testee.triggerException()).withMessageContaining(\"Expected: controller used to showcase what happens when an exception is thrown\");\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.I18nPropertiesSyncTest.checkNonInternationalizedStrings()",
+    "name": "checkNonInternationalizedStrings",
+    "className": "I18nPropertiesSyncTest",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\npublic void checkNonInternationalizedStrings() throws IOException {\r\n    Path root \u003d Paths.get(\"src/main\");\r\n    List\u003cPath\u003e files;\r\n    try (Stream\u003cPath\u003e stream \u003d Files.walk(root)) {\r\n        files \u003d stream.filter(p -\u003e p.toString().endsWith(\".java\") || p.toString().endsWith(\".html\")).filter(p -\u003e !p.toString().contains(\"/test/\")).filter(p -\u003e !p.getFileName().toString().endsWith(\"Test.java\")).toList();\r\n    }\r\n    StringBuilder report \u003d new StringBuilder();\r\n    for (Path file : files) {\r\n        List\u003cString\u003e lines \u003d Files.readAllLines(file);\r\n        for (int i \u003d 0; i \u003c lines.size(); i++) {\r\n            String line \u003d lines.get(i).trim();\r\n            if (line.startsWith(\"//\") || line.startsWith(\"@\") || line.contains(\"log.\") || line.contains(\"System.out\"))\r\n                continue;\r\n            if (file.toString().endsWith(\".html\")) {\r\n                boolean hasLiteralText \u003d HTML_TEXT_LITERAL.matcher(line).find();\r\n                boolean hasThTextAttribute \u003d HAS_TH_TEXT_ATTRIBUTE.matcher(line).find();\r\n                boolean isBracketOnly \u003d BRACKET_ONLY.matcher(line).find();\r\n                if (hasLiteralText \u0026\u0026 !line.contains(\"#{\") \u0026\u0026 !hasThTextAttribute \u0026\u0026 !isBracketOnly) {\r\n                    report.append(\"HTML: \").append(file).append(\" Line \").append(i + 1).append(\": \").append(line).append(\"\\n\");\r\n                }\r\n            }\r\n        }\r\n    }\r\n    if (!report.isEmpty()) {\r\n        fail(\"Hardcoded (non-internationalized) strings found:\\n\" + report);\r\n    }\r\n}",
+    "calls": [
+      "java.nio.file.Paths.get(java.lang.String, java.lang.String...)",
+      "java.nio.file.Files.walk(java.nio.file.Path, java.nio.file.FileVisitOption...)",
+      "java.util.stream.Stream.toList()",
+      "java.util.stream.Stream.filter(java.util.function.Predicate\u003c? super T\u003e)",
+      "java.util.stream.Stream.filter(java.util.function.Predicate\u003c? super T\u003e)",
+      "java.util.stream.Stream.filter(java.util.function.Predicate\u003c? super T\u003e)",
+      "java.lang.String.endsWith(java.lang.String)",
+      "java.nio.file.Path.toString()",
+      "java.lang.String.endsWith(java.lang.String)",
+      "java.nio.file.Path.toString()",
+      "java.lang.String.contains(java.lang.CharSequence)",
+      "java.nio.file.Path.toString()",
+      "java.lang.String.endsWith(java.lang.String)",
+      "java.nio.file.Path.toString()",
+      "java.nio.file.Path.getFileName()",
+      "java.nio.file.Files.readAllLines(java.nio.file.Path)",
+      "java.util.List.size()",
+      "java.lang.String.trim()",
+      "java.util.List.get(int)",
+      "java.lang.String.startsWith(java.lang.String)",
+      "java.lang.String.startsWith(java.lang.String)",
+      "java.lang.String.contains(java.lang.CharSequence)",
+      "java.lang.String.contains(java.lang.CharSequence)",
+      "java.lang.String.endsWith(java.lang.String)",
+      "java.nio.file.Path.toString()",
+      "java.util.regex.Matcher.find()",
+      "java.util.regex.Pattern.matcher(java.lang.CharSequence)",
+      "java.util.regex.Matcher.find()",
+      "java.util.regex.Pattern.matcher(java.lang.CharSequence)",
+      "java.util.regex.Matcher.find()",
+      "java.util.regex.Pattern.matcher(java.lang.CharSequence)",
+      "java.lang.String.contains(java.lang.CharSequence)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(int)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.Object)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.CharSequence.isEmpty()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.system.I18nPropertiesSyncTest.checkI18nPropertyFilesAreInSync()",
+    "name": "checkI18nPropertyFilesAreInSync",
+    "className": "I18nPropertiesSyncTest",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\npublic void checkI18nPropertyFilesAreInSync() throws IOException {\r\n    List\u003cPath\u003e propertyFiles;\r\n    try (Stream\u003cPath\u003e stream \u003d Files.walk(Paths.get(I18N_DIR))) {\r\n        propertyFiles \u003d stream.filter(p -\u003e p.getFileName().toString().startsWith(BASE_NAME)).filter(p -\u003e p.getFileName().toString().endsWith(PROPERTIES)).toList();\r\n    }\r\n    Map\u003cString, Properties\u003e localeToProps \u003d new HashMap\u003c\u003e();\r\n    for (Path path : propertyFiles) {\r\n        Properties props \u003d new Properties();\r\n        try (var reader \u003d Files.newBufferedReader(path)) {\r\n            props.load(reader);\r\n            localeToProps.put(path.getFileName().toString(), props);\r\n        }\r\n    }\r\n    String baseFile \u003d BASE_NAME + PROPERTIES;\r\n    Properties baseProps \u003d localeToProps.get(baseFile);\r\n    if (baseProps \u003d\u003d null) {\r\n        fail(\"Base properties file \u0027\" + baseFile + \"\u0027 not found.\");\r\n        return;\r\n    }\r\n    Set\u003cString\u003e baseKeys \u003d baseProps.stringPropertyNames();\r\n    StringBuilder report \u003d new StringBuilder();\r\n    for (Map.Entry\u003cString, Properties\u003e entry : localeToProps.entrySet()) {\r\n        String fileName \u003d entry.getKey();\r\n        if (fileName.equals(baseFile) || fileName.equals(\"messages_en.properties\"))\r\n            continue;\r\n        Properties props \u003d entry.getValue();\r\n        Set\u003cString\u003e missingKeys \u003d new TreeSet\u003c\u003e(baseKeys);\r\n        missingKeys.removeAll(props.stringPropertyNames());\r\n        if (!missingKeys.isEmpty()) {\r\n            report.append(\"Missing keys in \").append(fileName).append(\":\\n\");\r\n            missingKeys.forEach(k -\u003e report.append(\"  \").append(k).append(\"\\n\"));\r\n        }\r\n    }\r\n    if (!report.isEmpty()) {\r\n        fail(\"Translation files are not in sync:\\n\" + report);\r\n    }\r\n}",
+    "calls": [
+      "java.nio.file.Files.walk(java.nio.file.Path, java.nio.file.FileVisitOption...)",
+      "java.nio.file.Paths.get(java.lang.String, java.lang.String...)",
+      "java.util.stream.Stream.toList()",
+      "java.util.stream.Stream.filter(java.util.function.Predicate\u003c? super T\u003e)",
+      "java.util.stream.Stream.filter(java.util.function.Predicate\u003c? super T\u003e)",
+      "java.lang.String.startsWith(java.lang.String)",
+      "java.nio.file.Path.toString()",
+      "java.nio.file.Path.getFileName()",
+      "java.lang.String.endsWith(java.lang.String)",
+      "java.nio.file.Path.toString()",
+      "java.nio.file.Path.getFileName()",
+      "java.nio.file.Files.newBufferedReader(java.nio.file.Path)",
+      "java.util.Properties.load(java.io.Reader)",
+      "java.util.Map.put(K, V)",
+      "java.nio.file.Path.toString()",
+      "java.nio.file.Path.getFileName()",
+      "java.util.Map.get(java.lang.Object)",
+      "java.util.Properties.stringPropertyNames()",
+      "java.util.Map.entrySet()",
+      "java.util.Map.Entry.getKey()",
+      "java.lang.String.equals(java.lang.Object)",
+      "java.lang.String.equals(java.lang.Object)",
+      "java.util.Map.Entry.getValue()",
+      "java.util.Set.removeAll(java.util.Collection\u003c? extends java.lang.Object\u003e)",
+      "java.util.Properties.stringPropertyNames()",
+      "java.util.Set.isEmpty()",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.Iterable.forEach(java.util.function.Consumer\u003c? super T\u003e)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.StringBuilder.append(java.lang.String)",
+      "java.lang.CharSequence.isEmpty()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.james()",
+    "name": "james",
+    "className": "VetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Vet",
+    "params": "[]",
+    "body": "private Vet james() {\r\n    Vet james \u003d new Vet();\r\n    james.setFirstName(\"James\");\r\n    james.setLastName(\"Carter\");\r\n    james.setId(1);\r\n    return james;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.helen()",
+    "name": "helen",
+    "className": "VetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "Vet",
+    "params": "[]",
+    "body": "private Vet helen() {\r\n    Vet helen \u003d new Vet();\r\n    helen.setFirstName(\"Helen\");\r\n    helen.setLastName(\"Leary\");\r\n    helen.setId(2);\r\n    Specialty radiology \u003d new Specialty();\r\n    radiology.setId(1);\r\n    radiology.setName(\"radiology\");\r\n    helen.addSpecialty(radiology);\r\n    return helen;\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.setup()",
+    "name": "setup",
+    "className": "VetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@BeforeEach\r\nvoid setup() {\r\n    given(this.vets.findAll()).willReturn(Lists.newArrayList(james(), helen()));\r\n    given(this.vets.findAll(any(Pageable.class))).willReturn(new PageImpl\u003cVet\u003e(Lists.newArrayList(james(), helen())));\r\n}",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.VetControllerTests.james()",
+      "org.springframework.samples.petclinic.vet.VetControllerTests.helen()",
+      "org.springframework.samples.petclinic.vet.VetControllerTests.james()",
+      "org.springframework.samples.petclinic.vet.VetControllerTests.helen()"
+    ]
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.testShowVetListHtml()",
+    "name": "testShowVetListHtml",
+    "className": "VetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testShowVetListHtml() throws Exception {\r\n    mockMvc.perform(MockMvcRequestBuilders.get(\"/vets.html?page\u003d1\")).andExpect(status().isOk()).andExpect(model().attributeExists(\"listVets\")).andExpect(view().name(\"vets/vetList\"));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.testShowResourcesVetList()",
+    "name": "testShowResourcesVetList",
+    "className": "VetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testShowResourcesVetList() throws Exception {\r\n    ResultActions actions \u003d mockMvc.perform(get(\"/vets\").accept(MediaType.APPLICATION_JSON)).andExpect(status().isOk());\r\n    actions.andExpect(content().contentType(MediaType.APPLICATION_JSON)).andExpect(jsonPath(\"$.vetList[0].id\").value(1));\r\n}",
+    "calls": []
+  },
+  {
+    "fullName": "org.springframework.samples.petclinic.vet.VetTests.testSerialization()",
+    "name": "testSerialization",
+    "className": "VetTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "returnType": "void",
+    "params": "[]",
+    "body": "@Test\r\nvoid testSerialization() {\r\n    Vet vet \u003d new Vet();\r\n    vet.setFirstName(\"Zaphod\");\r\n    vet.setLastName(\"Beeblebrox\");\r\n    vet.setId(123);\r\n    @SuppressWarnings(\"deprecation\")\r\n    Vet other \u003d (Vet) SerializationUtils.deserialize(SerializationUtils.serialize(vet));\r\n    assertThat(other.getFirstName()).isEqualTo(vet.getFirstName());\r\n    assertThat(other.getLastName()).isEqualTo(vet.getLastName());\r\n    assertThat(other.getId()).isEqualTo(vet.getId());\r\n}",
+    "calls": []
+  }
+]

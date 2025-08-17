@@ -1,0 +1,1104 @@
+[
+  {
+    "name": "getId",
+    "fullName": "org.springframework.samples.petclinic.model.BaseEntity.getId",
+    "signature": "getId()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\BaseEntity.java",
+    "calls": []
+  },
+  {
+    "name": "setId",
+    "fullName": "org.springframework.samples.petclinic.model.BaseEntity.setId",
+    "signature": "setId(java.lang.Integer)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\BaseEntity.java",
+    "calls": []
+  },
+  {
+    "name": "isNew",
+    "fullName": "org.springframework.samples.petclinic.model.BaseEntity.isNew",
+    "signature": "isNew()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\BaseEntity.java",
+    "calls": []
+  },
+  {
+    "name": "getName",
+    "fullName": "org.springframework.samples.petclinic.model.NamedEntity.getName",
+    "signature": "getName()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\NamedEntity.java",
+    "calls": []
+  },
+  {
+    "name": "setName",
+    "fullName": "org.springframework.samples.petclinic.model.NamedEntity.setName",
+    "signature": "setName(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\NamedEntity.java",
+    "calls": []
+  },
+  {
+    "name": "toString",
+    "fullName": "org.springframework.samples.petclinic.model.NamedEntity.toString",
+    "signature": "toString()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\NamedEntity.java",
+    "calls": [
+      "org.springframework.samples.petclinic.model.NamedEntity.getName"
+    ]
+  },
+  {
+    "name": "getFirstName",
+    "fullName": "org.springframework.samples.petclinic.model.Person.getFirstName",
+    "signature": "getFirstName()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\Person.java",
+    "calls": []
+  },
+  {
+    "name": "setFirstName",
+    "fullName": "org.springframework.samples.petclinic.model.Person.setFirstName",
+    "signature": "setFirstName(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\Person.java",
+    "calls": []
+  },
+  {
+    "name": "getLastName",
+    "fullName": "org.springframework.samples.petclinic.model.Person.getLastName",
+    "signature": "getLastName()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\Person.java",
+    "calls": []
+  },
+  {
+    "name": "setLastName",
+    "fullName": "org.springframework.samples.petclinic.model.Person.setLastName",
+    "signature": "setLastName(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\model\\Person.java",
+    "calls": []
+  },
+  {
+    "name": "getAddress",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getAddress",
+    "signature": "getAddress()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "setAddress",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.setAddress",
+    "signature": "setAddress(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "getCity",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getCity",
+    "signature": "getCity()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "setCity",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.setCity",
+    "signature": "setCity(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "getTelephone",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getTelephone",
+    "signature": "getTelephone()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "setTelephone",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.setTelephone",
+    "signature": "setTelephone(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "getPets",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPets",
+    "signature": "getPets()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "getPet",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPet",
+    "signature": "getPet(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "getPet",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPet",
+    "signature": "getPet(java.lang.Integer)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "getPet",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.getPet",
+    "signature": "getPet(java.lang.String, boolean)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.Owner.getPet",
+      "org.springframework.samples.petclinic.owner.Owner.getPets",
+      "java.lang.Integer.equals",
+      "org.springframework.samples.petclinic.owner.Owner.getPets",
+      "java.lang.String.equalsIgnoreCase"
+    ]
+  },
+  {
+    "name": "toString",
+    "fullName": "org.springframework.samples.petclinic.owner.Owner.toString",
+    "signature": "toString()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Owner.java",
+    "calls": []
+  },
+  {
+    "name": "findOwner",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.findOwner",
+    "signature": "findOwner(java.lang.Integer)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerController.java",
+    "calls": []
+  },
+  {
+    "name": "initCreationForm",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.initCreationForm",
+    "signature": "initCreationForm()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerController.java",
+    "calls": []
+  },
+  {
+    "name": "initFindForm",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.initFindForm",
+    "signature": "initFindForm()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerController.java",
+    "calls": []
+  },
+  {
+    "name": "findPaginatedForOwnersLastName",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.findPaginatedForOwnersLastName",
+    "signature": "findPaginatedForOwnersLastName(int, java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerController.java",
+    "calls": []
+  },
+  {
+    "name": "initUpdateOwnerForm",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.initUpdateOwnerForm",
+    "signature": "initUpdateOwnerForm()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerController.java",
+    "calls": []
+  },
+  {
+    "name": "showOwner",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerController.showOwner",
+    "signature": "showOwner(int)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerController.java",
+    "calls": []
+  },
+  {
+    "name": "findById",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerRepository.findById",
+    "signature": "findById(java.lang.Integer)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerRepository.java",
+    "calls": []
+  },
+  {
+    "name": "setBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.setBirthDate",
+    "signature": "setBirthDate(java.time.LocalDate)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Pet.java",
+    "calls": []
+  },
+  {
+    "name": "getBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.getBirthDate",
+    "signature": "getBirthDate()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Pet.java",
+    "calls": []
+  },
+  {
+    "name": "getType",
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.getType",
+    "signature": "getType()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Pet.java",
+    "calls": []
+  },
+  {
+    "name": "getVisits",
+    "fullName": "org.springframework.samples.petclinic.owner.Pet.getVisits",
+    "signature": "getVisits()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Pet.java",
+    "calls": []
+  },
+  {
+    "name": "populatePetTypes",
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.populatePetTypes",
+    "signature": "populatePetTypes()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetController.java",
+    "calls": []
+  },
+  {
+    "name": "findOwner",
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.findOwner",
+    "signature": "findOwner(int)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetController.java",
+    "calls": []
+  },
+  {
+    "name": "findPet",
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.findPet",
+    "signature": "findPet(int, java.lang.Integer)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetController.java",
+    "calls": []
+  },
+  {
+    "name": "initUpdateForm",
+    "fullName": "org.springframework.samples.petclinic.owner.PetController.initUpdateForm",
+    "signature": "initUpdateForm()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetController.java",
+    "calls": []
+  },
+  {
+    "name": "parse",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatter.parse",
+    "signature": "parse(java.lang.String, java.util.Locale)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeFormatter.java",
+    "calls": []
+  },
+  {
+    "name": "findPetTypes",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeRepository.findPetTypes",
+    "signature": "findPetTypes()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeRepository.java",
+    "calls": []
+  },
+  {
+    "name": "supports",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidator.supports",
+    "signature": "supports(java.lang.Class\u003c?\u003e)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidator.java",
+    "calls": []
+  },
+  {
+    "name": "getDate",
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.getDate",
+    "signature": "getDate()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Visit.java",
+    "calls": []
+  },
+  {
+    "name": "setDate",
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.setDate",
+    "signature": "setDate(java.time.LocalDate)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Visit.java",
+    "calls": []
+  },
+  {
+    "name": "getDescription",
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.getDescription",
+    "signature": "getDescription()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Visit.java",
+    "calls": []
+  },
+  {
+    "name": "setDescription",
+    "fullName": "org.springframework.samples.petclinic.owner.Visit.setDescription",
+    "signature": "setDescription(java.lang.String)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\Visit.java",
+    "calls": []
+  },
+  {
+    "name": "loadPetWithVisit",
+    "fullName": "org.springframework.samples.petclinic.owner.VisitController.loadPetWithVisit",
+    "signature": "loadPetWithVisit(int, int, java.util.Map\u003cjava.lang.String, java.lang.Object\u003e)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\VisitController.java",
+    "calls": []
+  },
+  {
+    "name": "initNewVisitForm",
+    "fullName": "org.springframework.samples.petclinic.owner.VisitController.initNewVisitForm",
+    "signature": "initNewVisitForm()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\owner\\VisitController.java",
+    "calls": []
+  },
+  {
+    "name": "main",
+    "fullName": "org.springframework.samples.petclinic.PetClinicApplication.main",
+    "signature": "main(java.lang.String[])",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\PetClinicApplication.java",
+    "calls": []
+  },
+  {
+    "name": "petclinicCacheConfigurationCustomizer",
+    "fullName": "org.springframework.samples.petclinic.system.CacheConfiguration.petclinicCacheConfigurationCustomizer",
+    "signature": "petclinicCacheConfigurationCustomizer()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\system\\CacheConfiguration.java",
+    "calls": [
+      "org.springframework.samples.petclinic.system.CacheConfiguration.cacheConfiguration"
+    ]
+  },
+  {
+    "name": "cacheConfiguration",
+    "fullName": "org.springframework.samples.petclinic.system.CacheConfiguration.cacheConfiguration",
+    "signature": "cacheConfiguration()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\system\\CacheConfiguration.java",
+    "calls": []
+  },
+  {
+    "name": "triggerException",
+    "fullName": "org.springframework.samples.petclinic.system.CrashController.triggerException",
+    "signature": "triggerException()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\system\\CrashController.java",
+    "calls": []
+  },
+  {
+    "name": "localeResolver",
+    "fullName": "org.springframework.samples.petclinic.system.WebConfiguration.localeResolver",
+    "signature": "localeResolver()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\system\\WebConfiguration.java",
+    "calls": []
+  },
+  {
+    "name": "localeChangeInterceptor",
+    "fullName": "org.springframework.samples.petclinic.system.WebConfiguration.localeChangeInterceptor",
+    "signature": "localeChangeInterceptor()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\system\\WebConfiguration.java",
+    "calls": []
+  },
+  {
+    "name": "welcome",
+    "fullName": "org.springframework.samples.petclinic.system.WelcomeController.welcome",
+    "signature": "welcome()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\system\\WelcomeController.java",
+    "calls": []
+  },
+  {
+    "name": "getSpecialtiesInternal",
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal",
+    "signature": "getSpecialtiesInternal()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\Vet.java",
+    "calls": []
+  },
+  {
+    "name": "getSpecialties",
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.getSpecialties",
+    "signature": "getSpecialties()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\Vet.java",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal",
+      "java.util.Comparator.comparing",
+      "java.util.stream.Collectors.toList"
+    ]
+  },
+  {
+    "name": "getNrOfSpecialties",
+    "fullName": "org.springframework.samples.petclinic.vet.Vet.getNrOfSpecialties",
+    "signature": "getNrOfSpecialties()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\Vet.java",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.Vet.getSpecialtiesInternal"
+    ]
+  },
+  {
+    "name": "findPaginated",
+    "fullName": "org.springframework.samples.petclinic.vet.VetController.findPaginated",
+    "signature": "findPaginated(int)",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\VetController.java",
+    "calls": []
+  },
+  {
+    "name": "showResourcesVetList",
+    "fullName": "org.springframework.samples.petclinic.vet.VetController.showResourcesVetList",
+    "signature": "showResourcesVetList()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\VetController.java",
+    "calls": []
+  },
+  {
+    "name": "findAll",
+    "fullName": "org.springframework.samples.petclinic.vet.VetRepository.findAll",
+    "signature": "findAll()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\VetRepository.java",
+    "calls": []
+  },
+  {
+    "name": "getVetList",
+    "fullName": "org.springframework.samples.petclinic.vet.Vets.getVetList",
+    "signature": "getVetList()",
+    "file": "src\\main\\java\\org\\springframework\\samples\\petclinic\\vet\\Vets.java",
+    "calls": []
+  },
+  {
+    "name": "createValidator",
+    "fullName": "org.springframework.samples.petclinic.model.ValidatorTests.createValidator",
+    "signature": "createValidator()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\model\\ValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldNotValidateWhenFirstNameEmpty",
+    "fullName": "org.springframework.samples.petclinic.model.ValidatorTests.shouldNotValidateWhenFirstNameEmpty",
+    "signature": "shouldNotValidateWhenFirstNameEmpty()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\model\\ValidatorTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.model.ValidatorTests.createValidator"
+    ]
+  },
+  {
+    "name": "testFindAll",
+    "fullName": "org.springframework.samples.petclinic.MySqlIntegrationTests.testFindAll",
+    "signature": "testFindAll()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\MySqlIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "testOwnerDetails",
+    "fullName": "org.springframework.samples.petclinic.MySqlIntegrationTests.testOwnerDetails",
+    "signature": "testOwnerDetails()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\MySqlIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "container",
+    "fullName": "org.springframework.samples.petclinic.MysqlTestApplication.container",
+    "signature": "container()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\MysqlTestApplication.java",
+    "calls": []
+  },
+  {
+    "name": "main",
+    "fullName": "org.springframework.samples.petclinic.MysqlTestApplication.main",
+    "signature": "main(java.lang.String[])",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\MysqlTestApplication.java",
+    "calls": []
+  },
+  {
+    "name": "george",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.george",
+    "signature": "george()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": [
+      "java.time.LocalDate.now"
+    ]
+  },
+  {
+    "name": "setup",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.setup",
+    "signature": "setup()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.OwnerControllerTests.george",
+      "java.time.LocalDate.now"
+    ]
+  },
+  {
+    "name": "testInitCreationForm",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testInitCreationForm",
+    "signature": "testInitCreationForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessCreationFormSuccess",
+    "signature": "testProcessCreationFormSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormHasErrors",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessCreationFormHasErrors",
+    "signature": "testProcessCreationFormHasErrors()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testInitFindForm",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testInitFindForm",
+    "signature": "testInitFindForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessFindFormSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessFindFormSuccess",
+    "signature": "testProcessFindFormSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.OwnerControllerTests.george"
+    ]
+  },
+  {
+    "name": "testProcessFindFormByLastName",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessFindFormByLastName",
+    "signature": "testProcessFindFormByLastName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.OwnerControllerTests.george"
+    ]
+  },
+  {
+    "name": "testProcessFindFormNoOwnersFound",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessFindFormNoOwnersFound",
+    "signature": "testProcessFindFormNoOwnersFound()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": [
+      "java.util.List.of"
+    ]
+  },
+  {
+    "name": "testInitUpdateOwnerForm",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testInitUpdateOwnerForm",
+    "signature": "testInitUpdateOwnerForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateOwnerFormSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormSuccess",
+    "signature": "testProcessUpdateOwnerFormSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateOwnerFormUnchangedSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormUnchangedSuccess",
+    "signature": "testProcessUpdateOwnerFormUnchangedSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateOwnerFormHasErrors",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormHasErrors",
+    "signature": "testProcessUpdateOwnerFormHasErrors()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testShowOwner",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testShowOwner",
+    "signature": "testShowOwner()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateOwnerFormWithIdMismatch",
+    "fullName": "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormWithIdMismatch",
+    "signature": "testProcessUpdateOwnerFormWithIdMismatch()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\OwnerControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "setup",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.setup",
+    "signature": "setup()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testInitCreationForm",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.testInitCreationForm",
+    "signature": "testInitCreationForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessCreationFormSuccess",
+    "signature": "testProcessCreationFormSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithBlankName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithBlankName",
+    "signature": "testProcessCreationFormWithBlankName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithDuplicateName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithDuplicateName",
+    "signature": "testProcessCreationFormWithDuplicateName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithMissingPetType",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithMissingPetType",
+    "signature": "testProcessCreationFormWithMissingPetType()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithInvalidBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithInvalidBirthDate",
+    "signature": "testProcessCreationFormWithInvalidBirthDate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testInitUpdateForm",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testInitUpdateForm",
+    "signature": "testInitUpdateForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateFormSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessUpdateFormSuccess",
+    "signature": "testProcessUpdateFormSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateFormWithInvalidBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessUpdateFormHasErrors.testProcessUpdateFormWithInvalidBirthDate",
+    "signature": "testProcessUpdateFormWithInvalidBirthDate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateFormWithBlankName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessUpdateFormHasErrors.testProcessUpdateFormWithBlankName",
+    "signature": "testProcessUpdateFormWithBlankName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithBlankName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithBlankName",
+    "signature": "testProcessCreationFormWithBlankName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithDuplicateName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithDuplicateName",
+    "signature": "testProcessCreationFormWithDuplicateName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithMissingPetType",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithMissingPetType",
+    "signature": "testProcessCreationFormWithMissingPetType()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessCreationFormWithInvalidBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testProcessCreationFormWithInvalidBirthDate",
+    "signature": "testProcessCreationFormWithInvalidBirthDate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": [
+      "java.time.LocalDate.now",
+      "java.time.LocalDate.toString",
+      "java.time.LocalDate.plusMonths"
+    ]
+  },
+  {
+    "name": "testInitUpdateForm",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessCreationFormHasErrors.testInitUpdateForm",
+    "signature": "testInitUpdateForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateFormWithInvalidBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessUpdateFormHasErrors.testProcessUpdateFormWithInvalidBirthDate",
+    "signature": "testProcessUpdateFormWithInvalidBirthDate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessUpdateFormWithBlankName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetControllerTests.ProcessUpdateFormHasErrors.testProcessUpdateFormWithBlankName",
+    "signature": "testProcessUpdateFormWithBlankName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "setup",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.setup",
+    "signature": "setup()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeFormatterTests.java",
+    "calls": []
+  },
+  {
+    "name": "testPrint",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.testPrint",
+    "signature": "testPrint()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeFormatterTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldParse",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.shouldParse",
+    "signature": "shouldParse()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeFormatterTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.makePetTypes"
+    ]
+  },
+  {
+    "name": "shouldThrowParseException",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.shouldThrowParseException",
+    "signature": "shouldThrowParseException()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeFormatterTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.makePetTypes"
+    ]
+  },
+  {
+    "name": "makePetTypes",
+    "fullName": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.makePetTypes",
+    "signature": "makePetTypes()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetTypeFormatterTests.java",
+    "calls": []
+  },
+  {
+    "name": "setUp",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.setUp",
+    "signature": "setUp()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.testValidate",
+    "signature": "testValidate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidateWithInvalidPetName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.ValidateHasErrors.testValidateWithInvalidPetName",
+    "signature": "testValidateWithInvalidPetName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidateWithInvalidPetType",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.ValidateHasErrors.testValidateWithInvalidPetType",
+    "signature": "testValidateWithInvalidPetType()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidateWithInvalidBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.ValidateHasErrors.testValidateWithInvalidBirthDate",
+    "signature": "testValidateWithInvalidBirthDate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidateWithInvalidPetName",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.ValidateHasErrors.testValidateWithInvalidPetName",
+    "signature": "testValidateWithInvalidPetName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidateWithInvalidPetType",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.ValidateHasErrors.testValidateWithInvalidPetType",
+    "signature": "testValidateWithInvalidPetType()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "testValidateWithInvalidBirthDate",
+    "fullName": "org.springframework.samples.petclinic.owner.PetValidatorTests.ValidateHasErrors.testValidateWithInvalidBirthDate",
+    "signature": "testValidateWithInvalidBirthDate()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\PetValidatorTests.java",
+    "calls": []
+  },
+  {
+    "name": "init",
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.init",
+    "signature": "init()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\VisitControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testInitNewVisitForm",
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.testInitNewVisitForm",
+    "signature": "testInitNewVisitForm()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\VisitControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessNewVisitFormSuccess",
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.testProcessNewVisitFormSuccess",
+    "signature": "testProcessNewVisitFormSuccess()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\VisitControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testProcessNewVisitFormHasErrors",
+    "fullName": "org.springframework.samples.petclinic.owner.VisitControllerTests.testProcessNewVisitFormHasErrors",
+    "signature": "testProcessNewVisitFormHasErrors()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\owner\\VisitControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testFindAll",
+    "fullName": "org.springframework.samples.petclinic.PetClinicIntegrationTests.testFindAll",
+    "signature": "testFindAll()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\PetClinicIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "testOwnerDetails",
+    "fullName": "org.springframework.samples.petclinic.PetClinicIntegrationTests.testOwnerDetails",
+    "signature": "testOwnerDetails()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\PetClinicIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "main",
+    "fullName": "org.springframework.samples.petclinic.PetClinicIntegrationTests.main",
+    "signature": "main(java.lang.String[])",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\PetClinicIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldFindOwnersByLastName",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindOwnersByLastName",
+    "signature": "shouldFindOwnersByLastName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldFindSingleOwnerWithPet",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindSingleOwnerWithPet",
+    "signature": "shouldFindSingleOwnerWithPet()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldInsertOwner",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertOwner",
+    "signature": "shouldInsertOwner()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldUpdateOwner",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldUpdateOwner",
+    "signature": "shouldUpdateOwner()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldFindAllPetTypes",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindAllPetTypes",
+    "signature": "shouldFindAllPetTypes()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldInsertPetIntoDatabaseAndGenerateId",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertPetIntoDatabaseAndGenerateId",
+    "signature": "shouldInsertPetIntoDatabaseAndGenerateId()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": [
+      "java.time.LocalDate.now"
+    ]
+  },
+  {
+    "name": "shouldUpdatePetName",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldUpdatePetName",
+    "signature": "shouldUpdatePetName()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldFindVets",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindVets",
+    "signature": "shouldFindVets()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldAddNewVisitForPet",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldAddNewVisitForPet",
+    "signature": "shouldAddNewVisitForPet()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "shouldFindVisitsByPetId",
+    "fullName": "org.springframework.samples.petclinic.service.ClinicServiceTests.shouldFindVisitsByPetId",
+    "signature": "shouldFindVisitsByPetId()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\ClinicServiceTests.java",
+    "calls": []
+  },
+  {
+    "name": "getById",
+    "fullName": "org.springframework.samples.petclinic.service.EntityUtils.getById",
+    "signature": "getById(java.util.Collection\u003cT\u003e, java.lang.Class\u003cT\u003e, int)",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\service\\EntityUtils.java",
+    "calls": [
+      "java.lang.Class.isInstance"
+    ]
+  },
+  {
+    "name": "testTriggerExceptionJson",
+    "fullName": "org.springframework.samples.petclinic.system.CrashControllerIntegrationTests.testTriggerExceptionJson",
+    "signature": "testTriggerExceptionJson()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\system\\CrashControllerIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "testTriggerExceptionHtml",
+    "fullName": "org.springframework.samples.petclinic.system.CrashControllerIntegrationTests.testTriggerExceptionHtml",
+    "signature": "testTriggerExceptionHtml()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\system\\CrashControllerIntegrationTests.java",
+    "calls": []
+  },
+  {
+    "name": "testTriggerException",
+    "fullName": "org.springframework.samples.petclinic.system.CrashControllerTests.testTriggerException",
+    "signature": "testTriggerException()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\system\\CrashControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "checkNonInternationalizedStrings",
+    "fullName": "org.springframework.samples.petclinic.system.I18nPropertiesSyncTest.checkNonInternationalizedStrings",
+    "signature": "checkNonInternationalizedStrings()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\system\\I18nPropertiesSyncTest.java",
+    "calls": [
+      "java.nio.file.Paths.get",
+      "java.nio.file.Files.walk",
+      "java.util.stream.Stream.toList",
+      "java.util.stream.Stream.filter",
+      "java.util.stream.Stream.filter",
+      "java.util.stream.Stream.filter",
+      "java.lang.String.endsWith",
+      "java.nio.file.Path.toString",
+      "java.lang.String.endsWith",
+      "java.nio.file.Path.toString",
+      "java.lang.String.contains",
+      "java.nio.file.Path.toString",
+      "java.lang.String.endsWith",
+      "java.nio.file.Path.toString",
+      "java.nio.file.Path.getFileName",
+      "java.nio.file.Files.readAllLines",
+      "java.util.List.size",
+      "java.lang.String.trim",
+      "java.util.List.get",
+      "java.lang.String.startsWith",
+      "java.lang.String.startsWith",
+      "java.lang.String.contains",
+      "java.lang.String.contains",
+      "java.lang.String.endsWith",
+      "java.nio.file.Path.toString",
+      "java.util.regex.Matcher.find",
+      "java.util.regex.Pattern.matcher",
+      "java.util.regex.Matcher.find",
+      "java.util.regex.Pattern.matcher",
+      "java.util.regex.Matcher.find",
+      "java.util.regex.Pattern.matcher",
+      "java.lang.String.contains",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.CharSequence.isEmpty"
+    ]
+  },
+  {
+    "name": "checkI18nPropertyFilesAreInSync",
+    "fullName": "org.springframework.samples.petclinic.system.I18nPropertiesSyncTest.checkI18nPropertyFilesAreInSync",
+    "signature": "checkI18nPropertyFilesAreInSync()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\system\\I18nPropertiesSyncTest.java",
+    "calls": [
+      "java.nio.file.Files.walk",
+      "java.nio.file.Paths.get",
+      "java.util.stream.Stream.toList",
+      "java.util.stream.Stream.filter",
+      "java.util.stream.Stream.filter",
+      "java.lang.String.startsWith",
+      "java.nio.file.Path.toString",
+      "java.nio.file.Path.getFileName",
+      "java.lang.String.endsWith",
+      "java.nio.file.Path.toString",
+      "java.nio.file.Path.getFileName",
+      "java.nio.file.Files.newBufferedReader",
+      "java.util.Properties.load",
+      "java.util.Map.put",
+      "java.nio.file.Path.toString",
+      "java.nio.file.Path.getFileName",
+      "java.util.Map.get",
+      "java.util.Properties.stringPropertyNames",
+      "java.util.Map.entrySet",
+      "java.util.Map.Entry.getKey",
+      "java.lang.String.equals",
+      "java.lang.String.equals",
+      "java.util.Map.Entry.getValue",
+      "java.util.Set.removeAll",
+      "java.util.Properties.stringPropertyNames",
+      "java.util.Set.isEmpty",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.Iterable.forEach",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.StringBuilder.append",
+      "java.lang.CharSequence.isEmpty"
+    ]
+  },
+  {
+    "name": "james",
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.james",
+    "signature": "james()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\vet\\VetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "helen",
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.helen",
+    "signature": "helen()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\vet\\VetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "setup",
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.setup",
+    "signature": "setup()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\vet\\VetControllerTests.java",
+    "calls": [
+      "org.springframework.samples.petclinic.vet.VetControllerTests.james",
+      "org.springframework.samples.petclinic.vet.VetControllerTests.helen",
+      "org.springframework.samples.petclinic.vet.VetControllerTests.james",
+      "org.springframework.samples.petclinic.vet.VetControllerTests.helen"
+    ]
+  },
+  {
+    "name": "testShowVetListHtml",
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.testShowVetListHtml",
+    "signature": "testShowVetListHtml()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\vet\\VetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testShowResourcesVetList",
+    "fullName": "org.springframework.samples.petclinic.vet.VetControllerTests.testShowResourcesVetList",
+    "signature": "testShowResourcesVetList()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\vet\\VetControllerTests.java",
+    "calls": []
+  },
+  {
+    "name": "testSerialization",
+    "fullName": "org.springframework.samples.petclinic.vet.VetTests.testSerialization",
+    "signature": "testSerialization()",
+    "file": "src\\test\\java\\org\\springframework\\samples\\petclinic\\vet\\VetTests.java",
+    "calls": []
+  }
+]

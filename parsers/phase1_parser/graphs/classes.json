@@ -1,0 +1,685 @@
+[
+  {
+    "name": "BaseEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "fields": [
+      "@Id\r\n@GeneratedValue(strategy \u003d GenerationType.IDENTITY)\r\nprivate Integer id;"
+    ],
+    "methods": [
+      "public Integer getId()",
+      "public void setId(Integer id)",
+      "public boolean isNew()"
+    ],
+    "extendsList": [],
+    "implementsList": [
+      "Serializable"
+    ]
+  },
+  {
+    "name": "NamedEntity",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "fields": [
+      "@Column(name \u003d \"name\")\r\n@NotBlank\r\nprivate String name;"
+    ],
+    "methods": [
+      "public String getName()",
+      "public void setName(String name)",
+      "public String toString()"
+    ],
+    "extendsList": [
+      "BaseEntity"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "Person",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "fields": [
+      "@Column(name \u003d \"first_name\")\r\n@NotBlank\r\nprivate String firstName;",
+      "@Column(name \u003d \"last_name\")\r\n@NotBlank\r\nprivate String lastName;"
+    ],
+    "methods": [
+      "public String getFirstName()",
+      "public void setFirstName(String firstName)",
+      "public String getLastName()",
+      "public void setLastName(String lastName)"
+    ],
+    "extendsList": [
+      "BaseEntity"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "Owner",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "@Column(name \u003d \"address\")\r\n@NotBlank\r\nprivate String address;",
+      "@Column(name \u003d \"city\")\r\n@NotBlank\r\nprivate String city;",
+      "@Column(name \u003d \"telephone\")\r\n@NotBlank\r\n@Pattern(regexp \u003d \"\\\\d{10}\", message \u003d \"{telephone.invalid}\")\r\nprivate String telephone;",
+      "@OneToMany(cascade \u003d CascadeType.ALL, fetch \u003d FetchType.EAGER)\r\n@JoinColumn(name \u003d \"owner_id\")\r\n@OrderBy(\"name\")\r\nprivate final List\u003cPet\u003e pets \u003d new ArrayList\u003c\u003e();"
+    ],
+    "methods": [
+      "public String getAddress()",
+      "public void setAddress(String address)",
+      "public String getCity()",
+      "public void setCity(String city)",
+      "public String getTelephone()",
+      "public void setTelephone(String telephone)",
+      "public List\u003cPet\u003e getPets()",
+      "public void addPet(Pet pet)",
+      "public Pet getPet(String name)",
+      "public Pet getPet(Integer id)",
+      "public Pet getPet(String name, boolean ignoreNew)",
+      "public String toString()",
+      "public void addVisit(Integer petId, Visit visit)"
+    ],
+    "extendsList": [
+      "Person"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "OwnerController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private static final String VIEWS_OWNER_CREATE_OR_UPDATE_FORM \u003d \"owners/createOrUpdateOwnerForm\";",
+      "private final OwnerRepository owners;"
+    ],
+    "methods": [
+      "public void setAllowedFields(WebDataBinder dataBinder)",
+      "public Owner findOwner(@PathVariable(name \u003d \"ownerId\", required \u003d false) Integer ownerId)",
+      "public String initCreationForm()",
+      "public String processCreationForm(@Valid Owner owner, BindingResult result, RedirectAttributes redirectAttributes)",
+      "public String initFindForm()",
+      "public String processFindForm(@RequestParam(defaultValue \u003d \"1\") int page, Owner owner, BindingResult result, Model model)",
+      "private String addPaginationModel(int page, Model model, Page\u003cOwner\u003e paginated)",
+      "private Page\u003cOwner\u003e findPaginatedForOwnersLastName(int page, String lastname)",
+      "public String initUpdateOwnerForm()",
+      "public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable(\"ownerId\") int ownerId, RedirectAttributes redirectAttributes)",
+      "public ModelAndView showOwner(@PathVariable(\"ownerId\") int ownerId)"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "OwnerRepository",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [],
+    "methods": [
+      " Page\u003cOwner\u003e findByLastNameStartingWith(String lastName, Pageable pageable)",
+      " Optional\u003cOwner\u003e findById(@Nonnull Integer id)"
+    ],
+    "extendsList": [
+      "JpaRepository"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "Pet",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "@Column(name \u003d \"birth_date\")\r\n@DateTimeFormat(pattern \u003d \"yyyy-MM-dd\")\r\nprivate LocalDate birthDate;",
+      "@ManyToOne\r\n@JoinColumn(name \u003d \"type_id\")\r\nprivate PetType type;",
+      "@OneToMany(cascade \u003d CascadeType.ALL, fetch \u003d FetchType.EAGER)\r\n@JoinColumn(name \u003d \"pet_id\")\r\n@OrderBy(\"date ASC\")\r\nprivate final Set\u003cVisit\u003e visits \u003d new LinkedHashSet\u003c\u003e();"
+    ],
+    "methods": [
+      "public void setBirthDate(LocalDate birthDate)",
+      "public LocalDate getBirthDate()",
+      "public PetType getType()",
+      "public void setType(PetType type)",
+      "public Collection\u003cVisit\u003e getVisits()",
+      "public void addVisit(Visit visit)"
+    ],
+    "extendsList": [
+      "NamedEntity"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "PetController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private static final String VIEWS_PETS_CREATE_OR_UPDATE_FORM \u003d \"pets/createOrUpdatePetForm\";",
+      "private final OwnerRepository owners;",
+      "private final PetTypeRepository types;"
+    ],
+    "methods": [
+      "public Collection\u003cPetType\u003e populatePetTypes()",
+      "public Owner findOwner(@PathVariable(\"ownerId\") int ownerId)",
+      "public Pet findPet(@PathVariable(\"ownerId\") int ownerId, @PathVariable(name \u003d \"petId\", required \u003d false) Integer petId)",
+      "public void initOwnerBinder(WebDataBinder dataBinder)",
+      "public void initPetBinder(WebDataBinder dataBinder)",
+      "public String initCreationForm(Owner owner, ModelMap model)",
+      "public String processCreationForm(Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes)",
+      "public String initUpdateForm()",
+      "public String processUpdateForm(Owner owner, @Valid Pet pet, BindingResult result, RedirectAttributes redirectAttributes)",
+      "private void updatePetDetails(Owner owner, Pet pet)"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetType",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [],
+    "methods": [],
+    "extendsList": [
+      "NamedEntity"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "PetTypeFormatter",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private final PetTypeRepository types;"
+    ],
+    "methods": [
+      "public String print(PetType petType, Locale locale)",
+      "public PetType parse(String text, Locale locale) throws ParseException"
+    ],
+    "extendsList": [],
+    "implementsList": [
+      "Formatter"
+    ]
+  },
+  {
+    "name": "PetTypeRepository",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [],
+    "methods": [
+      " List\u003cPetType\u003e findPetTypes()"
+    ],
+    "extendsList": [
+      "JpaRepository"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "PetValidator",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private static final String REQUIRED \u003d \"required\";"
+    ],
+    "methods": [
+      "public void validate(Object obj, Errors errors)",
+      "public boolean supports(Class\u003c?\u003e clazz)"
+    ],
+    "extendsList": [],
+    "implementsList": [
+      "Validator"
+    ]
+  },
+  {
+    "name": "Visit",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "@Column(name \u003d \"visit_date\")\r\n@DateTimeFormat(pattern \u003d \"yyyy-MM-dd\")\r\nprivate LocalDate date;",
+      "@NotBlank\r\nprivate String description;"
+    ],
+    "methods": [
+      "public LocalDate getDate()",
+      "public void setDate(LocalDate date)",
+      "public String getDescription()",
+      "public void setDescription(String description)"
+    ],
+    "extendsList": [
+      "BaseEntity"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "VisitController",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private final OwnerRepository owners;"
+    ],
+    "methods": [
+      "public void setAllowedFields(WebDataBinder dataBinder)",
+      "public Visit loadPetWithVisit(@PathVariable(\"ownerId\") int ownerId, @PathVariable(\"petId\") int petId, Map\u003cString, Object\u003e model)",
+      "public String initNewVisitForm()",
+      "public String processNewVisitForm(@ModelAttribute Owner owner, @PathVariable int petId, @Valid Visit visit, BindingResult result, RedirectAttributes redirectAttributes)"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetClinicApplication",
+    "packageName": "org.springframework.samples.petclinic",
+    "fields": [],
+    "methods": [
+      "public static void main(String[] args)"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetClinicRuntimeHints",
+    "packageName": "org.springframework.samples.petclinic",
+    "fields": [],
+    "methods": [
+      "public void registerHints(RuntimeHints hints, ClassLoader classLoader)"
+    ],
+    "extendsList": [],
+    "implementsList": [
+      "RuntimeHintsRegistrar"
+    ]
+  },
+  {
+    "name": "CacheConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [],
+    "methods": [
+      "public JCacheManagerCustomizer petclinicCacheConfigurationCustomizer()",
+      "private javax.cache.configuration.Configuration\u003cObject, Object\u003e cacheConfiguration()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "CrashController",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [],
+    "methods": [
+      "public String triggerException()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "WebConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [],
+    "methods": [
+      "public LocaleResolver localeResolver()",
+      "public LocaleChangeInterceptor localeChangeInterceptor()",
+      "public void addInterceptors(InterceptorRegistry registry)"
+    ],
+    "extendsList": [],
+    "implementsList": [
+      "WebMvcConfigurer"
+    ]
+  },
+  {
+    "name": "WelcomeController",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [],
+    "methods": [
+      "public String welcome()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "Specialty",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [],
+    "methods": [],
+    "extendsList": [
+      "NamedEntity"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "Vet",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [
+      "@ManyToMany(fetch \u003d FetchType.EAGER)\r\n@JoinTable(name \u003d \"vet_specialties\", joinColumns \u003d @JoinColumn(name \u003d \"vet_id\"), inverseJoinColumns \u003d @JoinColumn(name \u003d \"specialty_id\"))\r\nprivate Set\u003cSpecialty\u003e specialties;"
+    ],
+    "methods": [
+      "protected Set\u003cSpecialty\u003e getSpecialtiesInternal()",
+      "public List\u003cSpecialty\u003e getSpecialties()",
+      "public int getNrOfSpecialties()",
+      "public void addSpecialty(Specialty specialty)"
+    ],
+    "extendsList": [
+      "Person"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "VetController",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [
+      "private final VetRepository vetRepository;"
+    ],
+    "methods": [
+      "public String showVetList(@RequestParam(defaultValue \u003d \"1\") int page, Model model)",
+      "private String addPaginationModel(int page, Page\u003cVet\u003e paginated, Model model)",
+      "private Page\u003cVet\u003e findPaginated(int page)",
+      "public Vets showResourcesVetList()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "VetRepository",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [],
+    "methods": [
+      " Collection\u003cVet\u003e findAll() throws DataAccessException",
+      " Page\u003cVet\u003e findAll(Pageable pageable) throws DataAccessException"
+    ],
+    "extendsList": [
+      "Repository"
+    ],
+    "implementsList": []
+  },
+  {
+    "name": "Vets",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [
+      "private List\u003cVet\u003e vets;"
+    ],
+    "methods": [
+      "public List\u003cVet\u003e getVetList()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "ValidatorTests",
+    "packageName": "org.springframework.samples.petclinic.model",
+    "fields": [],
+    "methods": [
+      "private Validator createValidator()",
+      " void shouldNotValidateWhenFirstNameEmpty()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "MySqlIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "fields": [
+      "@ServiceConnection\r\n@Container\r\nstatic MySQLContainer\u003c?\u003e container \u003d new MySQLContainer\u003c\u003e(DockerImageName.parse(\"mysql:9.2\"));",
+      "@LocalServerPort\r\nint port;",
+      "@Autowired\r\nprivate VetRepository vets;",
+      "@Autowired\r\nprivate RestTemplateBuilder builder;"
+    ],
+    "methods": [
+      " void testFindAll()",
+      " void testOwnerDetails()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "MysqlTestApplication",
+    "packageName": "org.springframework.samples.petclinic",
+    "fields": [],
+    "methods": [
+      " static MySQLContainer\u003c?\u003e container()",
+      "public static void main(String[] args)"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "OwnerControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private static final int TEST_OWNER_ID \u003d 1;",
+      "@Autowired\r\nprivate MockMvc mockMvc;",
+      "@MockitoBean\r\nprivate OwnerRepository owners;"
+    ],
+    "methods": [
+      "private Owner george()",
+      " void setup()",
+      " void testInitCreationForm() throws Exception",
+      " void testProcessCreationFormSuccess() throws Exception",
+      " void testProcessCreationFormHasErrors() throws Exception",
+      " void testInitFindForm() throws Exception",
+      " void testProcessFindFormSuccess() throws Exception",
+      " void testProcessFindFormByLastName() throws Exception",
+      " void testProcessFindFormNoOwnersFound() throws Exception",
+      " void testInitUpdateOwnerForm() throws Exception",
+      " void testProcessUpdateOwnerFormSuccess() throws Exception",
+      " void testProcessUpdateOwnerFormUnchangedSuccess() throws Exception",
+      " void testProcessUpdateOwnerFormHasErrors() throws Exception",
+      " void testShowOwner() throws Exception",
+      "public void testProcessUpdateOwnerFormWithIdMismatch() throws Exception"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private static final int TEST_OWNER_ID \u003d 1;",
+      "private static final int TEST_PET_ID \u003d 1;",
+      "@Autowired\r\nprivate MockMvc mockMvc;",
+      "@MockitoBean\r\nprivate OwnerRepository owners;",
+      "@MockitoBean\r\nprivate PetTypeRepository types;"
+    ],
+    "methods": [
+      " void setup()",
+      " void testInitCreationForm() throws Exception",
+      " void testProcessCreationFormSuccess() throws Exception",
+      " void testProcessUpdateFormSuccess() throws Exception"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "ProcessCreationFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [],
+    "methods": [
+      " void testProcessCreationFormWithBlankName() throws Exception",
+      " void testProcessCreationFormWithDuplicateName() throws Exception",
+      " void testProcessCreationFormWithMissingPetType() throws Exception",
+      " void testProcessCreationFormWithInvalidBirthDate() throws Exception",
+      " void testInitUpdateForm() throws Exception"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "ProcessUpdateFormHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [],
+    "methods": [
+      " void testProcessUpdateFormWithInvalidBirthDate() throws Exception",
+      " void testProcessUpdateFormWithBlankName() throws Exception"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetTypeFormatterTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "@Mock\r\nprivate PetTypeRepository types;",
+      "private PetTypeFormatter petTypeFormatter;"
+    ],
+    "methods": [
+      " void setup()",
+      " void testPrint()",
+      " void shouldParse() throws ParseException",
+      " void shouldThrowParseException()",
+      "private List\u003cPetType\u003e makePetTypes()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetValidatorTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private PetValidator petValidator;",
+      "private Pet pet;",
+      "private PetType petType;",
+      "private Errors errors;",
+      "private static final String petName \u003d \"Buddy\";",
+      "private static final String petTypeName \u003d \"Dog\";",
+      "private static final LocalDate petBirthDate \u003d LocalDate.of(1990, 1, 1);"
+    ],
+    "methods": [
+      " void setUp()",
+      " void testValidate()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "ValidateHasErrors",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [],
+    "methods": [
+      " void testValidateWithInvalidPetName()",
+      " void testValidateWithInvalidPetType()",
+      " void testValidateWithInvalidBirthDate()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "VisitControllerTests",
+    "packageName": "org.springframework.samples.petclinic.owner",
+    "fields": [
+      "private static final int TEST_OWNER_ID \u003d 1;",
+      "private static final int TEST_PET_ID \u003d 1;",
+      "@Autowired\r\nprivate MockMvc mockMvc;",
+      "@MockitoBean\r\nprivate OwnerRepository owners;"
+    ],
+    "methods": [
+      " void init()",
+      " void testInitNewVisitForm() throws Exception",
+      " void testProcessNewVisitFormSuccess() throws Exception",
+      " void testProcessNewVisitFormHasErrors() throws Exception"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "PetClinicIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic",
+    "fields": [
+      "@LocalServerPort\r\nint port;",
+      "@Autowired\r\nprivate VetRepository vets;",
+      "@Autowired\r\nprivate RestTemplateBuilder builder;"
+    ],
+    "methods": [
+      " void testFindAll()",
+      " void testOwnerDetails()",
+      "public static void main(String[] args)"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "ClinicServiceTests",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "fields": [
+      "@Autowired\r\nprotected OwnerRepository owners;",
+      "@Autowired\r\nprotected PetTypeRepository types;",
+      "@Autowired\r\nprotected VetRepository vets;",
+      "Pageable pageable;"
+    ],
+    "methods": [
+      " void shouldFindOwnersByLastName()",
+      " void shouldFindSingleOwnerWithPet()",
+      " void shouldInsertOwner()",
+      " void shouldUpdateOwner()",
+      " void shouldFindAllPetTypes()",
+      " void shouldInsertPetIntoDatabaseAndGenerateId()",
+      " void shouldUpdatePetName()",
+      " void shouldFindVets()",
+      " void shouldAddNewVisitForPet()",
+      " void shouldFindVisitsByPetId()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "EntityUtils",
+    "packageName": "org.springframework.samples.petclinic.service",
+    "fields": [],
+    "methods": [
+      "public static T getById(Collection\u003cT\u003e entities, Class\u003cT\u003e entityClass, int entityId) throws ObjectRetrievalFailureException"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "CrashControllerIntegrationTests",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [
+      "@Value(value \u003d \"${local.server.port}\")\r\nprivate int port;",
+      "@Autowired\r\nprivate TestRestTemplate rest;"
+    ],
+    "methods": [
+      " void testTriggerExceptionJson()",
+      " void testTriggerExceptionHtml()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "TestConfiguration",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [],
+    "methods": [],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "CrashControllerTests",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [
+      "final CrashController testee \u003d new CrashController();"
+    ],
+    "methods": [
+      " void testTriggerException()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "I18nPropertiesSyncTest",
+    "packageName": "org.springframework.samples.petclinic.system",
+    "fields": [
+      "private static final String I18N_DIR \u003d \"src/main/resources\";",
+      "private static final String BASE_NAME \u003d \"messages\";",
+      "public static final String PROPERTIES \u003d \".properties\";",
+      "private static final Pattern HTML_TEXT_LITERAL \u003d Pattern.compile(\"\u003e([^\u003c\u003e{}]+)\u003c\");",
+      "private static final Pattern BRACKET_ONLY \u003d Pattern.compile(\"\u003c[^\u003e]*\u003e\\\\s*[\\\\[\\\\]](?:\u0026nbsp;)?\\\\s*\u003c/[^\u003e]*\u003e\");",
+      "private static final Pattern HAS_TH_TEXT_ATTRIBUTE \u003d Pattern.compile(\"th:(u)?text\\\\s*\u003d\\\\s*\\\"[^\\\"]+\\\"\");"
+    ],
+    "methods": [
+      "public void checkNonInternationalizedStrings() throws IOException",
+      "public void checkI18nPropertyFilesAreInSync() throws IOException"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "VetControllerTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [
+      "@Autowired\r\nprivate MockMvc mockMvc;",
+      "@MockitoBean\r\nprivate VetRepository vets;"
+    ],
+    "methods": [
+      "private Vet james()",
+      "private Vet helen()",
+      " void setup()",
+      " void testShowVetListHtml() throws Exception",
+      " void testShowResourcesVetList() throws Exception"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  },
+  {
+    "name": "VetTests",
+    "packageName": "org.springframework.samples.petclinic.vet",
+    "fields": [],
+    "methods": [
+      " void testSerialization()"
+    ],
+    "extendsList": [],
+    "implementsList": []
+  }
+]
